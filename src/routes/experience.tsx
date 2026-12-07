@@ -88,7 +88,7 @@ export function MergedEducationExperiencePage() {
                   </div>
                   <div>
                     <div className="text-[11px] font-bold uppercase text-[#6B7280]">University</div>
-                    <div className="text-xs font-bold text-[#0F2D5C]">Pokhara Univ / NEC</div>
+                    <div className="text-xs font-bold text-[#0F2D5C]">Pokhara University / NEC</div>
                   </div>
                 </div>
               </div>

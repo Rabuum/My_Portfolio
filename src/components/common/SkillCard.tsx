@@ -19,7 +19,7 @@ const ICON_MAP: Record<string, typeof Layers> = {
   AutoCAD: Layers,
   "Civil 3D": Compass,
   ETABS: Building2,
-  "HEC-HMS": Droplets,
+  "HEC-RAS": Droplets,
   "MS Project": FolderCheck,
   "Quantity Estimation & BOQ": FolderCheck,
   Excel: FileSpreadsheet,

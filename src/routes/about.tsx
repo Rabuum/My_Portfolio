@@ -84,7 +84,7 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                     </div>
                     <div>
                       <div className="text-[11px] font-bold uppercase text-[#6B7280]">Academic Track</div>
-                      <div className="text-xs font-bold text-[#0F2D5C]">Pokhara Univ (CGPA 3.41)</div>
+                      <div className="text-xs font-bold text-[#0F2D5C]">Pokhara University (CGPA 3.41)</div>
                     </div>
                   </div>
 

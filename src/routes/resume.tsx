@@ -80,17 +80,12 @@ function ResumePage() {
                 </a>
               </div>
 
-              {/* PDF Document Container / Preview Image */}
-              <div className="rounded-2xl border border-[#E5E7EB] bg-[#F5F7FA] overflow-hidden p-2 shadow-inner min-h-[500px] flex items-center justify-center">
-                <img
-                  src="/Rabin_Giri_Resume.jpg"
-                  alt="Rabin Giri Resume Page Preview"
-                  className="w-full h-auto object-contain rounded-xl shadow-md"
-                  onError={(e) => {
-                    // Fallback to text preview if image render fails
-                    const target = e.currentTarget;
-                    target.style.display = "none";
-                  }}
+              {/* PDF Document Container / Preview */}
+              <div className="rounded-2xl border border-[#E5E7EB] bg-[#F5F7FA] overflow-hidden p-2 shadow-inner min-h-[600px] flex items-center justify-center">
+                <iframe
+                  src={`${profile.resumePdf}#view=FitH`}
+                  title="Rabin Giri CV Preview"
+                  className="w-full h-[680px] rounded-xl border-0 bg-white"
                 />
               </div>
             </motion.div>

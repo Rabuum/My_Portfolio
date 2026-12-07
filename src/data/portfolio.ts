@@ -88,14 +88,14 @@ export const PORTFOLIO_DATA = {
     phone: "+977 · On Request",
     linkedin: "https://www.linkedin.com/in/rabin-giri-076240363/",
     github: "https://github.com/Rabuum",
-    resumePdf: "/Rabin_Giri_Resume.pdf",
+    resumePdf: "/Rabin_Giri_CV.pdf",
     image: "/rabin-giri.png",
     bioShort:
       "Born and raised in Nepal, I am a Civil Engineering graduate who has always been drawn to the way water shapes landscapes and communities. From spending hours in the materials lab testing concrete specimens to standing on construction sites watching structures rise from the ground up, every experience has deepened my commitment to building resilient infrastructure for a changing climate. My heart is set on water resources engineering — not just as a career, but as a way to give back to a country where rivers are life.",
     bioLong:
       "I graduated with a B.E. in Civil Engineering from Nepal Engineering College, Pokhara University with a CGPA of 3.41 — a result of years of late nights, lab experiments, and genuine curiosity about how things are built to last. My undergraduate journey took me from mixing concrete specimens with self-healing agents to surveying construction sites in Kathmandu Valley, and every step reinforced the same belief: good engineering can quietly change lives. Now, I am channeling that passion toward water resources — studying river hydraulics, GIS catchment modeling, and preparing a research path toward an M.Sc. in Germany. Nepal has some of the most powerful rivers in the world, and I want to be part of the generation that harnesses them wisely.",
     stats: [
-      { label: "B.E. Civil", value: "Pokhara Univ", sub: "CGPA 3.41 / 4.00" },
+      { label: "B.E. Civil", value: "Pokhara University", sub: "CGPA 3.41 / 4.00" },
       { label: "Major Research", value: "3 Thesis Papers", sub: "Empirical & Lab PDFs" },
       { label: "Years Experience", value: "1+", sub: "Site & Lab Research" },
       { label: "Certifications", value: "5+", sub: "CAD, GIS & ETABS" },
@@ -314,7 +314,7 @@ export const PORTFOLIO_DATA = {
     {
       category: "Water Resources & Hydrology",
       skills: [
-        { name: "HEC-HMS", note: "Catchment rainfall-runoff hydrologic simulation" },
+        { name: "HEC-RAS", note: "1D steady & 2D unsteady river modeling (RAS Mapper), Civil 3D terrain meshing, inline structures (weirs, dams, cofferdams), and hydropower dam-break flood hazard mapping." },
       ],
     },
     {
@@ -604,34 +604,6 @@ Four distinct healing systems were evaluated:
 These findings highlight that localized, cost-effective admixtures can dramatically lengthen the maintenance lifecycle of concrete conduits, spillways, and hydraulic retaining walls in Nepal.`,
     },
     {
-      id: "post-hydraulic-modeling-himalayan",
-      slug: "hydraulic-modeling-2d-mountain-rivers",
-      title: "2D Hydraulic Modeling in Steep Himalayan River Basins",
-      excerpt:
-        "Addressing high-velocity supercritical flows, abrupt channel transitions, and sediment dynamics when simulating flash flood inundation across complex mountain terrain.",
-      date: "January 28, 2025",
-      readTime: "8 min read",
-      category: "Water Resources",
-      tags: ["Hydraulic Modeling", "Flood Routing", "Himalayan Rivers", "Hydrodynamics", "River Engineering"],
-      image: "/river-dam-nepal.jpg",
-      author: "Rabin Giri",
-      featured: true,
-      content: `### Challenges of Steep Mountain Hydraulics
-Hydraulic modeling in the Himalayas presents unique hydrodynamic conditions rarely encountered in lowland river systems. High channel gradients (>2%), intense seasonal monsoon discharge, supercritical flow regimes, and high bedload sediment transport challenge traditional 1D hydrodynamic equations.
-
-### 2D Hydrodynamic Mesh Setup & Stability Considerations
-When establishing a 2D flow domain for steep mountain valleys:
-- **Mesh Resolution & Orientation:** Computational cell sizes must align with sharp topographic breaks. Aligning mesh faces with embankments, rock cliffs, and training levees prevents artificial water volume loss and boundary dispersion.
-- **Manning's Roughness Coefficient ($n$):** High boulder concentration and bed irregularities necessitate composite $n$ values ranging from 0.045 to 0.080, calibrated against measured historical flood water marks.
-- **Full Momentum vs. Diffusion Wave Equations:** In high-gradient rivers with transitions between subcritical and supercritical flow (Froude number $Fr > 1$), solving the Full Momentum Shallow Water Equations is vital to capture standing waves, hydraulic jumps, and tailwater backwater effects accurately.
-
-### Practical Applications in Infrastructure Design
-Accurate 2D inundation mapping enables:
-1. Determining maximum water surface elevation (WSE) for hydropower powerhouse safety clearances.
-2. Sizing riprap boulder protections and gabion spurs along bridge approach roads.
-3. Establishing early warning flood routing zones for downstream settlements.`,
-    },
-    {
       id: "post-cement-quality",
       slug: "cement-quality-auditing-standards-nepal",
       title: "Quality Assessment & Fineness Standards of Commercial Cements in Nepal",
@@ -658,31 +630,6 @@ Key parameters examined under IS 4031 standards included:
 
 ### Guidance for Field Engineers
 For site engineers in Kathmandu Valley, maintaining on-site batch verification of setting time and 7-day cube testing is essential before casting primary structural frames, ensuring manufactured bags conform to design specifications.`,
-    },
-    {
-      id: "post-gis-watershed",
-      slug: "gis-catchment-delineation-mountain-hydrology",
-      title: "GIS-Driven Watershed Delineation & Runoff Modeling for Mountain Catchments",
-      excerpt:
-        "Leveraging high-resolution DEM data and ArcGIS spatial hydrology toolsets to delineate run-of-river catchment zones and estimate peak monsoon discharges.",
-      date: "August 22, 2024",
-      readTime: "7 min read",
-      category: "GIS & Hydrology",
-      tags: ["ArcGIS", "DEM Processing", "Catchment Delineation", "Hydrology", "Watershed"],
-      image: "/watershed.jpg",
-      author: "Rabin Giri",
-      featured: false,
-      content: `### Digital Elevation Models in Ungauged Mountain Basins
-A recurring challenge in Nepal's water resources sector is the scarcity of hydrometric gauging stations across high-altitude river tributaries. Spatial analysis via Geographic Information Systems (GIS) provides a systematic framework for delineating catchments, quantifying hypsometric curves, and calculating runoff coefficients.
-
-### Step-by-Step Processing Workflow
-1. **DEM Pre-Processing & Fill Sinks:** Raw ALOS PALSAR (12.5m) or SRTM (30m) DEMs contain spurious digital depressions that disrupt hydrological flow paths. The Fill Sink tool ensures continuous downhill drainage routing.
-2. **Flow Direction (D8 Algorithm):** Calculates the direction of steepest descent for each grid cell across the eight neighbor nodes.
-3. **Flow Accumulation & Stream Network Extraction:** Cells with cumulative upstream contributors exceeding a defined threshold (e.g., >1,000 cells) delineate permanent and intermittent stream channels.
-4. **Pour Point Selection & Watershed Boundary Generation:** Placing the pour point accurately at proposed intake or dam coordinates generates the exact hydrologic contributing boundary.
-
-### Integration with Rainfall-Runoff Models
-The delineated drainage area, mean basin slope, and stream length are fed directly into SCS-CN (Soil Conservation Service Curve Number) and HEC-HMS lumped models, allowing civil engineers to estimate 100-year design flood hydrographs essential for spillway sizing.`,
     },
   ] as BlogPost[],
 };

@@ -188,7 +188,7 @@ function LandingPage() {
                 className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3"
               >
                 {[
-                  { icon: GraduationCap, title: "B.E. Civil Graduate", sub: "Pokhara Univ (CGPA 3.41)" },
+                  { icon: GraduationCap, title: "B.E. Civil Graduate", sub: "Pokhara University (CGPA 3.41)" },
                   { icon: Briefcase, title: "Site & Lab Experience", sub: "Quality Control & Concrete Thesis" },
                   { icon: Droplets, title: "Water Resources", sub: "Hydrology & Hydraulics" },
                   { icon: Target, title: "Target Trajectory", sub: "Germany M.Sc." },
@@ -249,11 +249,11 @@ function LandingPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 sm:gap-6">
               {[
-                { icon: GraduationCap, title: "B.E. Civil", sub: "Pokhara Univ", note: "CGPA 3.41" },
-                { icon: Folder, value: "6+", sub: "Major Projects" },
+                { icon: GraduationCap, title: "B.E. Civil", sub: "Pokhara University", note: "CGPA 3.41" },
+                { icon: Folder, value: "3+", sub: "Major Projects" },
                 { icon: Briefcase, value: "1+", sub: "Years Experience" },
                 { icon: Award, value: "5+", sub: "Certifications" },
-                { icon: Wrench, value: "15+", sub: "Civil Software Tools" },
+                { icon: Wrench, value: "10+", sub: "Civil Software Tools" },
               ].map(({ icon: Icon, value, title, sub, note }, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <Icon className="h-7 w-7 sm:h-8 sm:w-8 text-white/80 shrink-0" />

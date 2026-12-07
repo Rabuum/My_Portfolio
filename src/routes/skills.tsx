@@ -12,7 +12,7 @@ export const Route = createFileRoute("/skills")({
       { title: "Skills & Software — Rabin Giri | Civil Engineer" },
       {
         name: "description",
-        content: "Civil Engineering software skills inventory for Rabin Giri covering AutoCAD, Civil 3D, ETABS, HEC-HMS, MS Project, and ArcGIS.",
+        content: "Civil Engineering software skills inventory for Rabin Giri covering AutoCAD, Civil 3D, ETABS, HEC-RAS, MS Project, and ArcGIS.",
       },
     ],
   }),
@@ -86,7 +86,7 @@ function SkillsPage() {
                   </div>
                   <div>
                     <div className="text-[11px] font-bold uppercase text-[#6B7280]">Water & GIS</div>
-                    <div className="text-xs font-bold text-[#0F2D5C]">HEC-HMS, ArcGIS, QGIS</div>
+                    <div className="text-xs font-bold text-[#0F2D5C]">HEC-RAS, ArcGIS, QGIS</div>
                   </div>
                 </div>
               </div>

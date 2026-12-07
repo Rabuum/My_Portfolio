@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink, CheckCircle2, Star, X, Target, UserCheck, ShieldCheck, Download, FileText } from "lucide-react";
+import { ExternalLink, CheckCircle2, Star, X, Target, UserCheck, ShieldCheck, FileText, Download } from "lucide-react";
 import { Project } from "../../data/portfolio";
 
 interface ProjectCardProps {
