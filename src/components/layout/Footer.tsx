@@ -28,7 +28,8 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 text-sm text-[#4B5563] max-w-md leading-relaxed">
-              Passionate Civil Engineering graduate focusing on Water Resources Engineering, hydrology research, and sustainable infrastructure development.
+              Passionate Civil Engineering graduate focusing on Water Resources Engineering,
+              hydrology research, and sustainable infrastructure development.
             </p>
             <div className="mt-6 flex items-center gap-3">
               <a
@@ -91,10 +92,12 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <strong className="text-[#333333]">Location:</strong> {PORTFOLIO_DATA.profile.location}
+                <strong className="text-[#333333]">Location:</strong>{" "}
+                {PORTFOLIO_DATA.profile.location}
               </li>
               <li>
-                <strong className="text-[#333333]">Status:</strong> B.E. Graduate · Germany M.Sc. Track
+                <strong className="text-[#333333]">Status:</strong> B.E. Graduate · Germany M.Sc.
+                Track
               </li>
             </ul>
           </div>
@@ -102,8 +105,10 @@ export function Footer() {
 
         {/* Bottom Bar & Back to Top */}
         <div className="mt-12 pt-6 border-t border-[#E5E7EB] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6B7280]">
-          <p>© {new Date().getFullYear()} {PORTFOLIO_DATA.profile.name}. All rights reserved.</p>
-          
+          <p>
+            © {new Date().getFullYear()} {PORTFOLIO_DATA.profile.name}. All rights reserved.
+          </p>
+
           <button
             onClick={scrollToTop}
             className="inline-flex items-center gap-2 rounded-lg border border-[#E5E7EB] bg-[#F5F7FA] px-3 py-1.5 font-semibold text-[#0F2D5C] hover:bg-[#0F2D5C] hover:text-white transition-all shadow-2xs"

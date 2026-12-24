@@ -67,7 +67,9 @@ function LandingPage() {
                 >
                   <div className="inline-flex items-center gap-2 rounded-full bg-[#0F2D5C]/10 border border-[#0F2D5C]/20 px-3 py-1 text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#0F2D5C] mb-3">
                     <Building2 className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0" />
-                    <span className="truncate">Civil Engineering · Water Resources & Infrastructure</span>
+                    <span className="truncate">
+                      Civil Engineering · Water Resources & Infrastructure
+                    </span>
                   </div>
 
                   <span className="text-base sm:text-xl font-bold text-[#4B5563] tracking-tight block">
@@ -141,7 +143,10 @@ function LandingPage() {
         </section>
 
         {/* ================= 2. ABOUT ME SUMMARY ================= */}
-        <section id="about-summary" className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-white">
+        <section
+          id="about-summary"
+          className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-white"
+        >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               <motion.div
@@ -188,12 +193,23 @@ function LandingPage() {
                 className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3"
               >
                 {[
-                  { icon: GraduationCap, title: "B.E. Civil Graduate", sub: "Pokhara University (CGPA 3.41)" },
-                  { icon: Briefcase, title: "Site & Lab Experience", sub: "Quality Control & Concrete Thesis" },
+                  {
+                    icon: GraduationCap,
+                    title: "B.E. Civil Graduate",
+                    sub: "Pokhara University (CGPA 3.41)",
+                  },
+                  {
+                    icon: Briefcase,
+                    title: "Site & Lab Experience",
+                    sub: "Quality Control & Concrete Thesis",
+                  },
                   { icon: Droplets, title: "Water Resources", sub: "Hydrology & Hydraulics" },
                   { icon: Target, title: "Target Trajectory", sub: "Germany M.Sc." },
                 ].map(({ icon: Icon, title, sub }) => (
-                  <div key={title} className="rounded-2xl border border-[#E5E7EB] bg-[#F5F7FA]/70 p-4 transition-all hover:border-[#0F2D5C]/40 hover:bg-white hover:shadow-md">
+                  <div
+                    key={title}
+                    className="rounded-2xl border border-[#E5E7EB] bg-[#F5F7FA]/70 p-4 transition-all hover:border-[#0F2D5C]/40 hover:bg-white hover:shadow-md"
+                  >
                     <div className="flex items-center gap-3">
                       <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white text-[#0F2D5C] border border-[#E5E7EB]">
                         <Icon className="h-4 w-4" />
@@ -211,7 +227,10 @@ function LandingPage() {
         </section>
 
         {/* ================= 3. KEY HIGHLIGHTS ================= */}
-        <section id="key-highlights" className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-[#F5F7FA]">
+        <section
+          id="key-highlights"
+          className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-[#F5F7FA]"
+        >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto px-4">
               <span className="text-xs font-extrabold uppercase tracking-widest text-[#0F2D5C]">
@@ -221,18 +240,38 @@ function LandingPage() {
                 Civil Engineering Specializations
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-[#4B5563]">
-                Combining structural design software, water resources modeling, and material science experimentation.
+                Combining structural design software, water resources modeling, and material science
+                experimentation.
               </p>
             </div>
 
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
-                { icon: Droplets, title: "Water Resources", desc: "Hydrology, river hydraulic modeling, ogee spillway design, and flood inundation mapping." },
-                { icon: Building2, title: "Structural Engineering", desc: "3D ETABS modeling, structural frame analysis, seismic lateral load calculations, and NBC code compliance." },
-                { icon: Compass, title: "GIS Watershed Mapping", desc: "ArcGIS spatial analysis, DEM processing, stream network delineation, and catchment slope mapping." },
-                { icon: Wrench, title: "Construction Management", desc: "Quantity estimation (BOQ), site quality assurance, concrete slump testing, and AutoCAD drafting." },
+                {
+                  icon: Droplets,
+                  title: "Water Resources",
+                  desc: "Hydrology, river hydraulic modeling, ogee spillway design, and flood inundation mapping.",
+                },
+                {
+                  icon: Building2,
+                  title: "Structural Engineering",
+                  desc: "3D ETABS modeling, structural frame analysis, seismic lateral load calculations, and NBC code compliance.",
+                },
+                {
+                  icon: Compass,
+                  title: "GIS Watershed Mapping",
+                  desc: "ArcGIS spatial analysis, DEM processing, stream network delineation, and catchment slope mapping.",
+                },
+                {
+                  icon: Wrench,
+                  title: "Construction Management",
+                  desc: "Quantity estimation (BOQ), site quality assurance, concrete slump testing, and AutoCAD drafting.",
+                },
               ].map(({ icon: Icon, title, desc }) => (
-                <div key={title} className="rounded-2xl border border-[#E5E7EB] bg-white p-5 shadow-sm hover:shadow-md transition-all">
+                <div
+                  key={title}
+                  className="rounded-2xl border border-[#E5E7EB] bg-white p-5 shadow-sm hover:shadow-md transition-all"
+                >
                   <div className="grid h-10 w-10 place-items-center rounded-xl bg-[#0F2D5C] text-white">
                     <Icon className="h-5 w-5" />
                   </div>
@@ -249,7 +288,12 @@ function LandingPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 sm:gap-6">
               {[
-                { icon: GraduationCap, title: "B.E. Civil", sub: "Pokhara University", note: "CGPA 3.41" },
+                {
+                  icon: GraduationCap,
+                  title: "B.E. Civil",
+                  sub: "Pokhara University",
+                  note: "CGPA 3.41",
+                },
                 { icon: Folder, value: "3+", sub: "Major Projects" },
                 { icon: Briefcase, value: "1+", sub: "Years Experience" },
                 { icon: Award, value: "5+", sub: "Certifications" },
@@ -273,7 +317,10 @@ function LandingPage() {
         </section>
 
         {/* ================= 5. FEATURED PROJECTS ================= */}
-        <section id="featured-projects" className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-white">
+        <section
+          id="featured-projects"
+          className="py-12 md:py-16 lg:py-20 border-b border-[#E5E7EB] bg-white"
+        >
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-3 border-b border-[#E5E7EB] pb-4">
               <div>
@@ -376,9 +423,7 @@ function LandingPage() {
                   </a>
 
                   <div className="px-5 pb-5 pt-3 border-t border-[#F3F4F6] flex items-center justify-between">
-                    <span className="text-[11px] font-medium text-[#6B7280]">
-                      By {post.author}
-                    </span>
+                    <span className="text-[11px] font-medium text-[#6B7280]">By {post.author}</span>
                     <a
                       href={`/blog?post=${encodeURIComponent(post.id)}`}
                       className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-[#0F2D5C] hover:text-[#2E5BFF] transition-colors"
@@ -417,7 +462,8 @@ function LandingPage() {
                     Let&apos;s Discuss Civil Engineering Research
                   </h2>
                   <p className="mt-2 text-sm text-white/80 leading-relaxed">
-                    Open for conversations regarding M.Sc. Water Resources admissions in Germany, research collaborations, or technical engineering roles.
+                    Open for conversations regarding M.Sc. Water Resources admissions in Germany,
+                    research collaborations, or technical engineering roles.
                   </p>
                 </div>
 

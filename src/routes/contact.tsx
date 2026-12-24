@@ -1,7 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Send, CheckCircle2, Sparkles, Clock, ExternalLink, ArrowRight } from "lucide-react";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Send,
+  CheckCircle2,
+  Sparkles,
+  Clock,
+  ExternalLink,
+  ArrowRight,
+} from "lucide-react";
 import { LinkedinIcon, GithubIcon } from "../components/common/SocialIcons";
 import { toast, Toaster } from "sonner";
 import { Navbar } from "../components/layout/Navbar";
@@ -12,7 +22,11 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Rabin Giri | Civil Engineer" },
-      { name: "description", content: "Contact Rabin Giri for research collaborations, graduate admissions, and engineering inquiries." },
+      {
+        name: "description",
+        content:
+          "Contact Rabin Giri for research collaborations, graduate admissions, and engineering inquiries.",
+      },
     ],
   }),
   component: ContactPage,
@@ -33,9 +47,18 @@ function ContactPage() {
     const subject = formData.subject.trim();
     const message = formData.message.trim();
 
-    if (!name) { toast.error("Please enter your full name."); return; }
-    if (!email || !EMAIL_REGEX.test(email)) { toast.error("Please enter a valid email address."); return; }
-    if (!message) { toast.error("Please enter your message."); return; }
+    if (!name) {
+      toast.error("Please enter your full name.");
+      return;
+    }
+    if (!email || !EMAIL_REGEX.test(email)) {
+      toast.error("Please enter a valid email address.");
+      return;
+    }
+    if (!message) {
+      toast.error("Please enter your message.");
+      return;
+    }
 
     const emailSubject = subject || `Portfolio Inquiry from ${name}`;
     const emailBody = `Hi Rabin,\n\nMy name is ${name} and I am reaching out via your portfolio.\n\n${message}\n\n---\nName: ${name}\nEmail: ${email}`;
@@ -54,7 +77,6 @@ function ContactPage() {
 
       <main className="flex-1 pt-20 sm:pt-24 pb-16 sm:pb-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-
           {/* Page Header */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -70,12 +92,12 @@ function ContactPage() {
               Contact Rabin Giri
             </h1>
             <p className="mt-3 text-sm sm:text-base text-[#4B5563] max-w-2xl mx-auto leading-relaxed px-4">
-              Open for research collaborations, graduate admissions inquiries, and engineering discussions. Reach out directly.
+              Open for research collaborations, graduate admissions inquiries, and engineering
+              discussions. Reach out directly.
             </p>
           </motion.div>
 
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8 items-start">
-
             {/* LEFT: Contact Form */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -87,7 +109,8 @@ function ContactPage() {
               <div className="bg-[#0F2D5C] px-8 py-6">
                 <h2 className="text-lg font-bold text-white font-heading">Send a Message</h2>
                 <p className="text-xs text-white/70 mt-1">
-                  Your message will be delivered directly to <span className="text-white font-semibold">{TARGET_EMAIL}</span>
+                  Your message will be delivered directly to{" "}
+                  <span className="text-white font-semibold">{TARGET_EMAIL}</span>
                 </p>
               </div>
 
@@ -98,9 +121,12 @@ function ContactPage() {
                       <CheckCircle2 className="h-8 w-8 text-emerald-600" />
                     </div>
                     <div>
-                      <h3 className="text-lg font-bold text-[#0F2D5C] font-heading">Message Ready to Send!</h3>
+                      <h3 className="text-lg font-bold text-[#0F2D5C] font-heading">
+                        Message Ready to Send!
+                      </h3>
                       <p className="mt-2 text-xs text-[#4B5563] leading-relaxed max-w-sm">
-                        Your Gmail compose window has opened and is pre-filled. Simply click <strong>Send</strong> in Gmail to deliver your message to Rabin.
+                        Your Gmail compose window has opened and is pre-filled. Simply click{" "}
+                        <strong>Send</strong> in Gmail to deliver your message to Rabin.
                       </p>
                     </div>
                     <button
@@ -142,7 +168,9 @@ function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-semibold text-[#374151] mb-2">Subject</label>
+                      <label className="block text-xs font-semibold text-[#374151] mb-2">
+                        Subject
+                      </label>
                       <input
                         type="text"
                         placeholder="What is this regarding?"
@@ -176,7 +204,8 @@ function ContactPage() {
                     </button>
 
                     <p className="text-center text-[11px] text-[#9CA3AF]">
-                      Clicking Send opens your Gmail with the message pre-filled. One click to deliver.
+                      Clicking Send opens your Gmail with the message pre-filled. One click to
+                      deliver.
                     </p>
                   </form>
                 )}
@@ -193,7 +222,9 @@ function ContactPage() {
             >
               {/* Contact Details Card */}
               <div className="bg-white rounded-3xl border border-[#E5E7EB] shadow-sm p-6">
-                <h3 className="text-sm font-bold text-[#0F2D5C] font-heading mb-5">Contact Details</h3>
+                <h3 className="text-sm font-bold text-[#0F2D5C] font-heading mb-5">
+                  Contact Details
+                </h3>
 
                 <div className="space-y-4">
                   <a href={`mailto:${TARGET_EMAIL}`} className="flex items-center gap-4 group">
@@ -201,8 +232,12 @@ function ContactPage() {
                       <Mail className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">Email</div>
-                      <div className="text-xs font-semibold text-[#0F2D5C] group-hover:underline">{TARGET_EMAIL}</div>
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">
+                        Email
+                      </div>
+                      <div className="text-xs font-semibold text-[#0F2D5C] group-hover:underline">
+                        {TARGET_EMAIL}
+                      </div>
                     </div>
                   </a>
 
@@ -211,7 +246,9 @@ function ContactPage() {
                       <Clock className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">Response Time</div>
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">
+                        Response Time
+                      </div>
                       <div className="text-xs font-semibold text-[#0F2D5C]">Within 24 Hours</div>
                     </div>
                   </div>
@@ -221,7 +258,9 @@ function ContactPage() {
                       <Phone className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">Phone</div>
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">
+                        Phone
+                      </div>
                       <div className="text-xs font-semibold text-[#0F2D5C]">{profile.phone}</div>
                     </div>
                   </div>
@@ -231,14 +270,18 @@ function ContactPage() {
                       <MapPin className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">Location</div>
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF]">
+                        Location
+                      </div>
                       <div className="text-xs font-semibold text-[#0F2D5C]">{profile.location}</div>
                     </div>
                   </div>
                 </div>
 
                 <div className="mt-6 pt-5 border-t border-[#F3F4F6]">
-                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF] mb-3">Find Me Online</p>
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-[#9CA3AF] mb-3">
+                    Find Me Online
+                  </p>
                   <div className="flex flex-col gap-2">
                     <a
                       href={profile.linkedin}
@@ -272,17 +315,19 @@ function ContactPage() {
               <div className="bg-[#0F2D5C] rounded-3xl p-6 text-white shadow-md">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-white/60">Currently Available</span>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-white/60">
+                    Currently Available
+                  </span>
                 </div>
                 <h4 className="text-sm font-bold text-white font-heading leading-snug">
                   Open for Admissions & Research Collaboration
                 </h4>
                 <p className="mt-2 text-xs text-white/70 leading-relaxed">
-                  Applying for M.Sc. programs in Germany — Water Resources Engineering, Hydraulic Modeling & Hydrology.
+                  Applying for M.Sc. programs in Germany — Water Resources Engineering, Hydraulic
+                  Modeling & Hydrology.
                 </p>
               </div>
             </motion.div>
-
           </div>
         </div>
       </main>

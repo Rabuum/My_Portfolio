@@ -1,6 +1,14 @@
 ﻿import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { Download, FileText, GraduationCap, Briefcase, Wrench, ExternalLink, CheckCircle2 } from "lucide-react";
+import {
+  Download,
+  FileText,
+  GraduationCap,
+  Briefcase,
+  Wrench,
+  ExternalLink,
+  CheckCircle2,
+} from "lucide-react";
 import { Navbar } from "../components/layout/Navbar";
 import { Footer } from "../components/layout/Footer";
 import { PORTFOLIO_DATA } from "../data/portfolio";
@@ -11,7 +19,8 @@ export const Route = createFileRoute("/resume")({
       { title: "Resume â€” Rabin Giri Civil Engineer" },
       {
         name: "description",
-        content: "View and download the official CV / Resume of Rabin Giri, Civil Engineering graduate from Nepal specializing in Water Resources Engineering.",
+        content:
+          "View and download the official CV / Resume of Rabin Giri, Civil Engineering graduate from Nepal specializing in Water Resources Engineering.",
       },
     ],
   }),
@@ -42,7 +51,8 @@ function ResumePage() {
                 Curriculum Vitae & Dossier
               </h1>
               <p className="mt-2 text-base text-[#4B5563] max-w-xl">
-                Comprehensive summary of academic credentials, site engineering experience, and technical skills.
+                Comprehensive summary of academic credentials, site engineering experience, and
+                technical skills.
               </p>
             </div>
 
@@ -101,7 +111,9 @@ function ResumePage() {
                 {education.map((edu) => (
                   <div key={edu.id} className="space-y-1">
                     <div className="text-sm font-bold text-[#0F2D5C]">{edu.degree}</div>
-                    <div className="text-xs text-[#4B5563]">{edu.institution} ({edu.duration})</div>
+                    <div className="text-xs text-[#4B5563]">
+                      {edu.institution} ({edu.duration})
+                    </div>
                     <div className="text-xs font-bold text-emerald-700 mt-1">Grade: {edu.gpa}</div>
                   </div>
                 ))}
@@ -115,9 +127,14 @@ function ResumePage() {
                 </div>
                 <div className="space-y-4">
                   {experience.map((exp) => (
-                    <div key={exp.id} className="border-b border-[#E5E7EB]/60 pb-3 last:border-0 last:pb-0">
+                    <div
+                      key={exp.id}
+                      className="border-b border-[#E5E7EB]/60 pb-3 last:border-0 last:pb-0"
+                    >
                       <div className="text-sm font-bold text-[#0F2D5C]">{exp.role}</div>
-                      <div className="text-xs text-[#4B5563]">{exp.company} Â· {exp.duration}</div>
+                      <div className="text-xs text-[#4B5563]">
+                        {exp.company} Â· {exp.duration}
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -130,7 +147,17 @@ function ResumePage() {
                   <h3 className="text-lg font-bold text-[#0F2D5C]">Key Technical Skills</h3>
                 </div>
                 <div className="flex flex-wrap gap-1.5">
-                  {["AutoCAD 2D/3D", "ArcGIS Spatial", "ETABS Structural", "Python", "Self-Healing Concrete", "Hydrology", "Hydraulics", "Soil Testing", "Site Management"].map((sk) => (
+                  {[
+                    "AutoCAD 2D/3D",
+                    "ArcGIS Spatial",
+                    "ETABS Structural",
+                    "Python",
+                    "Self-Healing Concrete",
+                    "Hydrology",
+                    "Hydraulics",
+                    "Soil Testing",
+                    "Site Management",
+                  ].map((sk) => (
                     <span
                       key={sk}
                       className="inline-flex items-center gap-1 rounded-md bg-[#F5F7FA] border border-[#E5E7EB] px-2.5 py-1 text-xs font-bold text-[#0F2D5C]"
@@ -150,4 +177,3 @@ function ResumePage() {
     </div>
   );
 }
-

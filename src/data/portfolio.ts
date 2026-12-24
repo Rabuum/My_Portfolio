@@ -1,7 +1,8 @@
 export interface Project {
   id: string;
   title: string;
-  category: "Concrete & Materials" | "Quality Assurance & Testing" | "Research & Standards Proposal";
+  category:
+    "Concrete & Materials" | "Quality Assurance & Testing" | "Research & Standards Proposal";
   description: string;
   purpose: string;
   image: string;
@@ -101,8 +102,14 @@ export const PORTFOLIO_DATA = {
       { label: "Certifications", value: "5+", sub: "CAD, GIS & ETABS" },
       { label: "Civil Tools", value: "15+", sub: "AutoCAD, Civil 3D, GIS" },
     ],
-    goals: "To contribute to sustainable infrastructure & climate-resilient water resource management systems.",
-    interests: ["Water Resource Engineering", "Hydrology & Hydraulics", "Structural Analysis & ETABS", "GIS Watershed Mapping"],
+    goals:
+      "To contribute to sustainable infrastructure & climate-resilient water resource management systems.",
+    interests: [
+      "Water Resource Engineering",
+      "Hydrology & Hydraulics",
+      "Structural Analysis & ETABS",
+      "GIS Watershed Mapping",
+    ],
   },
 
   nav: [
@@ -163,7 +170,14 @@ export const PORTFOLIO_DATA = {
         "Prepared catchment maps and Civil 3D topographic contours supporting hydropower planning.",
         "Delivered accurate Bar Bending Schedules (BBS) and coordinated engineering drawings with clients.",
       ],
-      technologies: ["ArcGIS", "Autodesk Civil 3D", "AutoCAD", "BBS Detailing", "Quantity Estimation", "Hydrological Analysis"],
+      technologies: [
+        "ArcGIS",
+        "Autodesk Civil 3D",
+        "AutoCAD",
+        "BBS Detailing",
+        "Quantity Estimation",
+        "Hydrological Analysis",
+      ],
     },
     {
       id: "exp-researcher",
@@ -182,7 +196,13 @@ export const PORTFOLIO_DATA = {
         "Demonstrated significant crack sealing and strength recovery in modified concrete specimens.",
         "Thesis recognized for empirical laboratory rigor and technical precision.",
       ],
-      technologies: ["Concrete Technology", "Structural Analysis", "Compressive Strength UTM", "Materials Science", "Thesis Documentation"],
+      technologies: [
+        "Concrete Technology",
+        "Structural Analysis",
+        "Compressive Strength UTM",
+        "Materials Science",
+        "Thesis Documentation",
+      ],
     },
     {
       id: "exp-future-trajectory",
@@ -199,7 +219,13 @@ export const PORTFOLIO_DATA = {
       achievements: [
         "Constructed comprehensive academic dossier for German Master's (M.Sc.) admissions.",
       ],
-      technologies: ["Water Resource Engineering", "Hydraulic Engineering", "HEC-HMS", "ArcGIS", "Hydrology"],
+      technologies: [
+        "Water Resource Engineering",
+        "Hydraulic Engineering",
+        "HEC-HMS",
+        "ArcGIS",
+        "Hydrology",
+      ],
     },
   ] as ExperienceItem[],
 
@@ -262,9 +288,16 @@ export const PORTFOLIO_DATA = {
         "Conducted field site surveys across 5 construction locations (Mahalaxmisthan, Tokha, Dhapasi, Mulpani), revealing 70% consumer preference for Shivam cement.",
       ],
       role: "Co-Researcher & Field Surveyor (Preshina Bartaula, Rabin Giri, Rakshya Laxmi Sharma, Ranjan Shrestha)",
-      institution: "Nepal Engineering College, Department of Civil Engineering (Pokhara University)",
+      institution:
+        "Nepal Engineering College, Department of Civil Engineering (Pokhara University)",
       supervisor: "Asst. Prof. Tejeshwini Singh & Assoc. Prof. Ramesh Khanal (H.O.D.)",
-      standards: ["IS 4031 Part 1", "IS 4031 Part 4", "IS 4031 Part 5", "IS 4031 Part 11", "IS 456:2000"],
+      standards: [
+        "IS 4031 Part 1",
+        "IS 4031 Part 4",
+        "IS 4031 Part 5",
+        "IS 4031 Part 11",
+        "IS 456:2000",
+      ],
     },
     {
       id: "proj-cement-quality-proposal",
@@ -291,7 +324,8 @@ export const PORTFOLIO_DATA = {
         "Established environmental control guidelines, safety protocols, and calibration procedures to prevent honeycomb defects during specimen casting.",
       ],
       role: "Co-Author & Proposal Developer (Preshina Bartaula, Rabin Giri, Rakshya Laxmi Sharma, Ranjan Shrestha)",
-      institution: "Nepal Engineering College, Department of Civil Engineering (Pokhara University)",
+      institution:
+        "Nepal Engineering College, Department of Civil Engineering (Pokhara University)",
       supervisor: "Assoc. Prof. Dibyashree Lohani",
       standards: ["NS: 49:2041", "IS 269:1989", "IS 8112:1989", "IS 12269:1987", "NBSM Guidelines"],
     },
@@ -301,29 +335,42 @@ export const PORTFOLIO_DATA = {
     {
       category: "Design & Drafting",
       skills: [
-        { name: "AutoCAD (2D & 3D)", note: "Drafting, structural layouts & hydraulic section profiles" },
+        {
+          name: "AutoCAD (2D & 3D)",
+          note: "Drafting, structural layouts & hydraulic section profiles",
+        },
         { name: "Civil 3D", note: "Surface terrain modeling, road corridors & earthwork volumes" },
       ],
     },
     {
       category: "Structural Engineering",
-      skills: [
-        { name: "ETABS", note: "Multi-storey RC building modeling & seismic analysis" },
-      ],
+      skills: [{ name: "ETABS", note: "Multi-storey RC building modeling & seismic analysis" }],
     },
     {
       category: "Water Resources & Hydrology",
       skills: [
-        { name: "HEC-RAS", note: "1D steady & 2D unsteady river modeling (RAS Mapper), Civil 3D terrain meshing, inline structures (weirs, dams, cofferdams), and hydropower dam-break flood hazard mapping." },
+        {
+          name: "HEC-RAS",
+          note: "1D steady & 2D unsteady river modeling (RAS Mapper), Civil 3D terrain meshing, inline structures (weirs, dams, cofferdams), and hydropower dam-break flood hazard mapping.",
+        },
       ],
     },
     {
       category: "Project Management & Construction",
       skills: [
         { name: "MS Project", note: "Gantt charts, resource allocation & project tracking" },
-        { name: "Quantity Estimation & BOQ", note: "Rate analysis, material costing & site estimation" },
-        { name: "MS Excel", note: "Spreadsheets, engineering calculations & Bar Bending Schedules" },
-        { name: "MS Word", note: "Technical documentation, report preparation & engineering specifications" },
+        {
+          name: "Quantity Estimation & BOQ",
+          note: "Rate analysis, material costing & site estimation",
+        },
+        {
+          name: "MS Excel",
+          note: "Spreadsheets, engineering calculations & Bar Bending Schedules",
+        },
+        {
+          name: "MS Word",
+          note: "Technical documentation, report preparation & engineering specifications",
+        },
       ],
     },
     {
@@ -343,7 +390,8 @@ export const PORTFOLIO_DATA = {
       date: "2024",
       credentialUrl: "#",
       badgeText: "CAD Specialist",
-      image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=400&q=80",
+      image:
+        "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=400&q=80",
     },
     {
       id: "cert-arcgis",
@@ -352,7 +400,8 @@ export const PORTFOLIO_DATA = {
       date: "2024",
       credentialUrl: "#",
       badgeText: "GIS Analyst",
-      image: "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=400&q=80",
+      image:
+        "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=400&q=80",
     },
     {
       id: "cert-etabs",
@@ -361,7 +410,8 @@ export const PORTFOLIO_DATA = {
       date: "2023",
       credentialUrl: "#",
       badgeText: "Structural Design",
-      image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=400&q=80",
+      image:
+        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=400&q=80",
     },
     {
       id: "cert-hydraulics",
@@ -370,7 +420,8 @@ export const PORTFOLIO_DATA = {
       date: "2024",
       credentialUrl: "#",
       badgeText: "Hydraulics Specialist",
-      image: "https://images.unsplash.com/photo-1574482620826-40685ca5ebd2?auto=format&fit=crop&w=400&q=80",
+      image:
+        "https://images.unsplash.com/photo-1574482620826-40685ca5ebd2?auto=format&fit=crop&w=400&q=80",
     },
     {
       id: "cert-thesis",
@@ -379,7 +430,8 @@ export const PORTFOLIO_DATA = {
       date: "2024",
       credentialUrl: "#",
       badgeText: "Research Excellence",
-      image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=400&q=80",
+      image:
+        "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=400&q=80",
     },
   ] as CertificationItem[],
 
@@ -393,7 +445,14 @@ export const PORTFOLIO_DATA = {
       date: "April 2025",
       readTime: "5 min read",
       category: "Water Resources",
-      tags: ["Water Resources", "Melamchi Flood", "Flood Resilience", "Hydrology", "Himalayan Rivers", "Personal Journey"],
+      tags: [
+        "Water Resources",
+        "Melamchi Flood",
+        "Flood Resilience",
+        "Hydrology",
+        "Himalayan Rivers",
+        "Personal Journey",
+      ],
       image: "/melamchi-flood.jpg",
       author: "Rabin Giri",
       featured: true,
@@ -455,7 +514,14 @@ I hope to develop the knowledge and skills to contribute to practical and sustai
       date: "March 2025",
       readTime: "7 min read",
       category: "Water Resources",
-      tags: ["Urban Drainage", "Kathmandu Floods", "Hydrology", "Stormwater", "Runoff Management", "Civil Engineering"],
+      tags: [
+        "Urban Drainage",
+        "Kathmandu Floods",
+        "Hydrology",
+        "Stormwater",
+        "Runoff Management",
+        "Civil Engineering",
+      ],
       image: "/kathmandu-flood-aerial.jpg",
       author: "Rabin Giri",
       featured: true,
@@ -580,7 +646,13 @@ As I continue my journey in Water Resources Engineering, I am convinced that wit
       date: "March 15, 2025",
       readTime: "6 min read",
       category: "Concrete & Materials",
-      tags: ["Concrete Technology", "Self-Healing Agents", "Microencapsulation", "IS 516", "UTM Testing"],
+      tags: [
+        "Concrete Technology",
+        "Self-Healing Agents",
+        "Microencapsulation",
+        "IS 516",
+        "UTM Testing",
+      ],
       image: "/concrete-slump-test.jpg",
       author: "Rabin Giri",
       featured: false,

@@ -13,7 +13,8 @@ export const Route = createFileRoute("/projects")({
       { title: "Projects â€” Rabin Giri | Civil Engineer" },
       {
         name: "description",
-        content: "Engineering & research project portfolio of Rabin Giri based on empirical laboratory research reports, concrete self-healing experiments, and Nepalese cement quality assessment.",
+        content:
+          "Engineering & research project portfolio of Rabin Giri based on empirical laboratory research reports, concrete self-healing experiments, and Nepalese cement quality assessment.",
       },
     ],
   }),
@@ -34,15 +35,12 @@ function ProjectsPage() {
 
   const filteredProjects = useMemo(() => {
     return projects.filter((project) => {
-      const matchesCategory =
-        selectedCategory === "All" || project.category === selectedCategory;
+      const matchesCategory = selectedCategory === "All" || project.category === selectedCategory;
       const matchesSearch =
         project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
         project.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
         (project.purpose && project.purpose.toLowerCase().includes(searchQuery.toLowerCase())) ||
-        project.technologies.some((t) =>
-          t.toLowerCase().includes(searchQuery.toLowerCase())
-        );
+        project.technologies.some((t) => t.toLowerCase().includes(searchQuery.toLowerCase()));
 
       return matchesCategory && matchesSearch;
     });
@@ -72,7 +70,9 @@ function ProjectsPage() {
                   Featured Research & Engineering Projects
                 </h1>
                 <p className="mt-2 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
-                  Undergraduate experimental research conducted at Nepal Engineering College (Pokhara University) evaluating self-healing concrete agents, commercial OPC cement quality compliance, and standardized testing frameworks in Nepal.
+                  Undergraduate experimental research conducted at Nepal Engineering College
+                  (Pokhara University) evaluating self-healing concrete agents, commercial OPC
+                  cement quality compliance, and standardized testing frameworks in Nepal.
                 </p>
               </div>
 
@@ -83,7 +83,9 @@ function ProjectsPage() {
                     <FolderKanban className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Primary Focus</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Primary Focus
+                    </div>
                     <div className="text-xs font-bold text-[#0F2D5C]">3 Core Research Dossiers</div>
                   </div>
                 </div>
@@ -93,8 +95,12 @@ function ProjectsPage() {
                     <Sparkles className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Specialized Research</div>
-                    <div className="text-xs font-bold text-[#0F2D5C]">Self-Healing Concrete (~88% Recovery)</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Specialized Research
+                    </div>
+                    <div className="text-xs font-bold text-[#0F2D5C]">
+                      Self-Healing Concrete (~88% Recovery)
+                    </div>
                   </div>
                 </div>
 
@@ -103,8 +109,12 @@ function ProjectsPage() {
                     <Award className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Code Compliance</div>
-                    <div className="text-xs font-bold text-[#0F2D5C]">IS 516, IS 4031, IS 456 & NS Codes</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Code Compliance
+                    </div>
+                    <div className="text-xs font-bold text-[#0F2D5C]">
+                      IS 516, IS 4031, IS 456 & NS Codes
+                    </div>
                   </div>
                 </div>
               </div>
@@ -164,7 +174,8 @@ function ProjectsPage() {
                 No matching research projects found
               </h3>
               <p className="mt-1 text-xs text-[#6B7280]">
-                Try searching for keywords like "Self-Healing", "Epoxy", "Sieve", "Gypsum", or "IS 4031".
+                Try searching for keywords like "Self-Healing", "Epoxy", "Sieve", "Gypsum", or "IS
+                4031".
               </p>
               <button
                 onClick={() => {
@@ -184,4 +195,3 @@ function ProjectsPage() {
     </div>
   );
 }
-

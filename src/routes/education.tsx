@@ -7,7 +7,8 @@ export const Route = createFileRoute("/education")({
       { title: "Education & Experience — Rabin Giri Civil Engineer" },
       {
         name: "description",
-        content: "Merged Academic Education and Professional Experience timeline for Rabin Giri, Civil Engineering graduate from Nepal.",
+        content:
+          "Merged Academic Education and Professional Experience timeline for Rabin Giri, Civil Engineering graduate from Nepal.",
       },
     ],
   }),

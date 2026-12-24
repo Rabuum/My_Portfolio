@@ -35,8 +35,8 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-hairline: var(--hairline);
-  --color-navy: #0F2D5C;
-  --color-soft-blue: #2E5BFF;
+  --color-navy: #0f2d5c;
+  --color-soft-blue: #2e5bff;
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
   --color-paper: var(--paper);
@@ -46,29 +46,29 @@
   --radius: 0.75rem;
 
   --paper: #ffffff;
-  --background: #F5F7FA;
+  --background: #f5f7fa;
   --foreground: #333333;
-  --ink: #0F2D5C;
-  --ink-soft: #4B5563;
+  --ink: #0f2d5c;
+  --ink-soft: #4b5563;
 
   --card: #ffffff;
   --card-foreground: #333333;
   --popover: #ffffff;
   --popover-foreground: #333333;
 
-  --primary: #0F2D5C;
+  --primary: #0f2d5c;
   --primary-foreground: #ffffff;
-  --secondary: #F5F7FA;
-  --secondary-foreground: #0F2D5C;
-  --muted: #E5E7EB;
-  --muted-foreground: #6B7280;
-  --accent: #2E5BFF;
+  --secondary: #f5f7fa;
+  --secondary-foreground: #0f2d5c;
+  --muted: #e5e7eb;
+  --muted-foreground: #6b7280;
+  --accent: #2e5bff;
   --accent-foreground: #ffffff;
 
-  --border: #E5E7EB;
-  --hairline: #E5E7EB;
-  --input: #D1D5DB;
-  --ring: #0F2D5C;
+  --border: #e5e7eb;
+  --hairline: #e5e7eb;
+  --input: #d1d5db;
+  --ring: #0f2d5c;
 }
 
 @layer base {
@@ -99,7 +99,12 @@
     background: var(--color-primary);
     color: var(--color-paper);
   }
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     font-family: var(--font-heading);
     letter-spacing: -0.02em;
     font-weight: 700;
@@ -116,8 +121,7 @@
 
 .bg-grid-paper {
   background-size: 28px 28px;
-  background-image: 
+  background-image:
     linear-gradient(to right, rgba(15, 45, 92, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(15, 45, 92, 0.04) 1px, transparent 1px);
 }
-

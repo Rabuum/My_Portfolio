@@ -143,8 +143,7 @@ function BlogPage() {
 
   const filteredPosts = useMemo(() => {
     return blogPosts.filter((post) => {
-      const matchesCategory =
-        selectedCategory === "All" || post.category === selectedCategory;
+      const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;
       const q = searchQuery.toLowerCase().trim();
       const matchesSearch =
         !q ||
@@ -181,8 +180,9 @@ function BlogPage() {
                 Engineering & Research Blog
               </h1>
               <p className="mt-3 text-sm sm:text-base text-[#4B5563] leading-relaxed">
-                Reflections, personal motivation, experimental laboratory findings, and computational modeling strategies in
-                Water Resources Engineering, river hydraulics, flood resilience, and autonomous self-healing concrete.
+                Reflections, personal motivation, experimental laboratory findings, and
+                computational modeling strategies in Water Resources Engineering, river hydraulics,
+                flood resilience, and autonomous self-healing concrete.
               </p>
             </div>
 
@@ -412,9 +412,7 @@ function BlogPage() {
 
                   {/* Card Footer CTA */}
                   <div className="px-5 pb-5 pt-3 border-t border-[#F3F4F6] flex items-center justify-between">
-                    <span className="text-[11px] font-medium text-[#6B7280]">
-                      By {post.author}
-                    </span>
+                    <span className="text-[11px] font-medium text-[#6B7280]">By {post.author}</span>
                     <button
                       onClick={(e) => {
                         e.stopPropagation();
@@ -442,8 +440,9 @@ function BlogPage() {
                   Interested in discussing this research?
                 </h3>
                 <p className="mt-2 text-xs sm:text-sm text-white/80 leading-relaxed">
-                  I welcome feedback, discussions, and prospective collaborations on water resources,
-                  hydraulic modeling, flood mitigation, or sustainable materials engineering.
+                  I welcome feedback, discussions, and prospective collaborations on water
+                  resources, hydraulic modeling, flood mitigation, or sustainable materials
+                  engineering.
                 </p>
               </div>
 
@@ -485,9 +484,7 @@ function BlogPage() {
                   <span className="text-xs font-bold uppercase tracking-wider text-[#0F2D5C] bg-[#0F2D5C]/10 px-2.5 py-0.5 rounded-md">
                     {activeModalPost.category}
                   </span>
-                  <span className="text-xs text-[#6B7280]">
-                    • {activeModalPost.readTime}
-                  </span>
+                  <span className="text-xs text-[#6B7280]">• {activeModalPost.readTime}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <button
@@ -524,7 +521,9 @@ function BlogPage() {
                     {activeModalPost.title}
                   </h2>
                   <div className="mt-3 flex flex-wrap items-center gap-4 text-xs text-[#6B7280]">
-                    <span className="font-semibold text-[#0F2D5C]">By {activeModalPost.author}</span>
+                    <span className="font-semibold text-[#0F2D5C]">
+                      By {activeModalPost.author}
+                    </span>
                     <span>Published: {activeModalPost.date}</span>
                   </div>
                 </div>
@@ -549,7 +548,10 @@ function BlogPage() {
                     if (imgMatch) {
                       const [, alt, src] = imgMatch;
                       return (
-                        <figure key={i} className="my-6 rounded-2xl overflow-hidden border border-[#E5E7EB] bg-[#F5F7FA] shadow-xs">
+                        <figure
+                          key={i}
+                          className="my-6 rounded-2xl overflow-hidden border border-[#E5E7EB] bg-[#F5F7FA] shadow-xs"
+                        >
                           <img
                             src={src}
                             alt={alt}
@@ -618,7 +620,10 @@ function BlogPage() {
                           {lines.map((l, li) => {
                             const clean = l.replace(/^[-*]\s+|\d+\.\s+/, "");
                             return (
-                              <li key={li} className="text-xs sm:text-sm text-[#4B5563] leading-relaxed">
+                              <li
+                                key={li}
+                                className="text-xs sm:text-sm text-[#4B5563] leading-relaxed"
+                              >
                                 {renderFormattedText(clean)}
                               </li>
                             );
@@ -654,9 +659,7 @@ function BlogPage() {
 
               {/* Modal Footer */}
               <div className="sticky bottom-0 bg-[#F5F7FA] border-t border-[#E5E7EB] px-5 sm:px-7 py-3.5 flex items-center justify-between">
-                <span className="text-xs text-[#6B7280]">
-                  Portfolio of {profile.name}
-                </span>
+                <span className="text-xs text-[#6B7280]">Portfolio of {profile.name}</span>
                 <div className="flex items-center gap-2">
                   <Link
                     to="/contact"

@@ -11,7 +11,8 @@ export const Route = createFileRoute("/certifications")({
       { title: "Certifications — Rabin Giri Civil Engineer" },
       {
         name: "description",
-        content: "Professional certifications and technical workshop credentials earned by Rabin Giri in AutoCAD, ArcGIS, ETABS, and research excellence.",
+        content:
+          "Professional certifications and technical workshop credentials earned by Rabin Giri in AutoCAD, ArcGIS, ETABS, and research excellence.",
       },
     ],
   }),
@@ -41,7 +42,8 @@ function CertificationsPage() {
               Certifications & Technical Trainings
             </h1>
             <p className="mt-3 text-base text-[#4B5563] max-w-2xl leading-relaxed">
-              Verified certifications from recognized engineering societies, council workshops, and academic research boards.
+              Verified certifications from recognized engineering societies, council workshops, and
+              academic research boards.
             </p>
           </motion.div>
 
@@ -80,9 +82,7 @@ function CertificationsPage() {
                     {cert.name}
                   </h3>
 
-                  <p className="mt-2 text-xs sm:text-sm text-[#4B5563]">
-                    {cert.organization}
-                  </p>
+                  <p className="mt-2 text-xs sm:text-sm text-[#4B5563]">{cert.organization}</p>
                 </div>
 
                 <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex items-center justify-between">

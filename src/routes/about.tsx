@@ -24,7 +24,8 @@ export const Route = createFileRoute("/about")({
       { title: "About â€” Rabin Giri | Civil Engineer" },
       {
         name: "description",
-        content: "Professional summary of Rabin Giri, Civil Engineering graduate specializing in Water Resources Engineering, structural modeling, and hydrology research.",
+        content:
+          "Professional summary of Rabin Giri, Civil Engineering graduate specializing in Water Resources Engineering, structural modeling, and hydrology research.",
       },
     ],
   }),
@@ -69,10 +70,14 @@ function AboutPage() {
                     About Me
                   </h1>
                   <p className="mt-2 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
-                    I’m a civil engineer with a strong interest in water resources and the way water shapes communities and landscapes. Growing up in Nepal, I’ve seen firsthand both the importance and the challenges of our rivers, which inspired my interest in hydraulics and water related engineering.
-
-I completed my B.E. in Civil Engineering from Nepal Engineering College with a CGPA of 3.41, focusing on hydraulics, water resources, and structural analysis. I’m now looking to take my journey further through research in water resources and hydrology, with Germany as the next chapter of my academic journey.
-
+                    I’m a civil engineer with a strong interest in water resources and the way water
+                    shapes communities and landscapes. Growing up in Nepal, I’ve seen firsthand both
+                    the importance and the challenges of our rivers, which inspired my interest in
+                    hydraulics and water related engineering. I completed my B.E. in Civil
+                    Engineering from Nepal Engineering College with a CGPA of 3.41, focusing on
+                    hydraulics, water resources, and structural analysis. I’m now looking to take my
+                    journey further through research in water resources and hydrology, with Germany
+                    as the next chapter of my academic journey.
                   </p>
                 </div>
 
@@ -83,8 +88,12 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                       <GraduationCap className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">Academic Track</div>
-                      <div className="text-xs font-bold text-[#0F2D5C]">Pokhara University (CGPA 3.41)</div>
+                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                        Academic Track
+                      </div>
+                      <div className="text-xs font-bold text-[#0F2D5C]">
+                        Pokhara University (CGPA 3.41)
+                      </div>
                     </div>
                   </div>
 
@@ -93,8 +102,12 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                       <Droplets className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">Core Focus</div>
-                      <div className="text-xs font-bold text-[#0F2D5C]">Water Resources & Hydrology</div>
+                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                        Core Focus
+                      </div>
+                      <div className="text-xs font-bold text-[#0F2D5C]">
+                        Water Resources & Hydrology
+                      </div>
                     </div>
                   </div>
 
@@ -103,7 +116,9 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                       <Target className="h-4 w-4" />
                     </div>
                     <div>
-                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">Target Career</div>
+                      <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                        Target Career
+                      </div>
                       <div className="text-xs font-bold text-[#0F2D5C]">Germany M.Sc.</div>
                     </div>
                   </div>
@@ -144,9 +159,7 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
               </div>
 
               <div className="mt-5 pt-3 border-t border-[#E5E7EB] flex items-center justify-between">
-                <span className="font-signature text-2xl font-bold text-[#0F2D5C]">
-                  Rabin Giri
-                </span>
+                <span className="font-signature text-2xl font-bold text-[#0F2D5C]">Rabin Giri</span>
                 <Link
                   to="/contact"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F2D5C] hover:text-[#2E5BFF]"
@@ -181,7 +194,8 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                   </div>
 
                   <p className="mt-3 text-xs text-[#4B5563] leading-relaxed">
-                    B.E. Civil Engineering from Nepal Engineering College, Pokhara University. Specialized thesis on autonomous self-healing concrete formulations.
+                    B.E. Civil Engineering from Nepal Engineering College, Pokhara University.
+                    Specialized thesis on autonomous self-healing concrete formulations.
                   </p>
 
                   {/* Civil Engineering Image & Key Highlights */}
@@ -199,17 +213,24 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                   <ul className="mt-3 space-y-1.5 text-xs text-[#333333]">
                     <li className="flex items-start gap-1.5">
                       <CheckCircle2 className="h-3.5 w-3.5 text-[#2E5BFF] shrink-0 mt-0.5" />
-                      <span className="text-[11px]">Undergraduate Thesis: Autonomous Sealing Concrete</span>
+                      <span className="text-[11px]">
+                        Undergraduate Thesis: Autonomous Sealing Concrete
+                      </span>
                     </li>
                     <li className="flex items-start gap-1.5">
                       <CheckCircle2 className="h-3.5 w-3.5 text-[#2E5BFF] shrink-0 mt-0.5" />
-                      <span className="text-[11px]">Academic Merit Standing (CGPA 3.41 / 4.00)</span>
+                      <span className="text-[11px]">
+                        Academic Merit Standing (CGPA 3.41 / 4.00)
+                      </span>
                     </li>
                   </ul>
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-[#E5E7EB]">
-                  <Link to="/education" className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1">
+                  <Link
+                    to="/education"
+                    className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1"
+                  >
                     <span>View Education Dossier</span>
                     <ArrowRight className="h-3 w-3" />
                   </Link>
@@ -238,7 +259,8 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                   </div>
 
                   <p className="mt-3 text-xs text-[#4B5563] leading-relaxed">
-                    Site quality inspection, AutoCAD structural drafting, and laboratory compressive strength testing on structural concrete specimens.
+                    Site quality inspection, AutoCAD structural drafting, and laboratory compressive
+                    strength testing on structural concrete specimens.
                   </p>
 
                   {/* Civil Site & Lab Testing Image */}
@@ -256,17 +278,24 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                   <ul className="mt-3 space-y-1.5 text-xs text-[#333333]">
                     <li className="flex items-start gap-1.5">
                       <CheckCircle2 className="h-3.5 w-3.5 text-[#2E5BFF] shrink-0 mt-0.5" />
-                      <span className="text-[11px]">Material Testing & Compressive Strength Recovery</span>
+                      <span className="text-[11px]">
+                        Material Testing & Compressive Strength Recovery
+                      </span>
                     </li>
                     <li className="flex items-start gap-1.5">
                       <CheckCircle2 className="h-3.5 w-3.5 text-[#2E5BFF] shrink-0 mt-0.5" />
-                      <span className="text-[11px]">AutoCAD 2D/3D Drafting & Field Quality Control</span>
+                      <span className="text-[11px]">
+                        AutoCAD 2D/3D Drafting & Field Quality Control
+                      </span>
                     </li>
                   </ul>
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-[#E5E7EB]">
-                  <Link to="/education" className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1">
+                  <Link
+                    to="/education"
+                    className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1"
+                  >
                     <span>View Practical Experience</span>
                     <ArrowRight className="h-3 w-3" />
                   </Link>
@@ -288,12 +317,15 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-[#0F2D5C]">Areas of Interest</h3>
-                      <span className="text-[11px] font-semibold text-[#0F2D5C]">Water & Structure</span>
+                      <span className="text-[11px] font-semibold text-[#0F2D5C]">
+                        Water & Structure
+                      </span>
                     </div>
                   </div>
 
                   <p className="mt-3 text-xs text-[#4B5563] leading-relaxed">
-                    Specialized focus on hydraulic engineering, dam spillway calculations, ETABS structural modeling, and GIS watershed delineation.
+                    Specialized focus on hydraulic engineering, dam spillway calculations, ETABS
+                    structural modeling, and GIS watershed delineation.
                   </p>
 
                   <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
@@ -321,7 +353,10 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-[#E5E7EB]">
-                  <Link to="/skills" className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1">
+                  <Link
+                    to="/skills"
+                    className="text-xs font-bold text-[#2E5BFF] hover:underline flex items-center gap-1"
+                  >
                     <span>Explore Software Tools</span>
                     <ArrowRight className="h-3 w-3" />
                   </Link>
@@ -381,5 +416,3 @@ I completed my B.E. in Civil Engineering from Nepal Engineering College with a C
     </div>
   );
 }
-
-

@@ -12,7 +12,8 @@ export const Route = createFileRoute("/skills")({
       { title: "Skills & Software — Rabin Giri | Civil Engineer" },
       {
         name: "description",
-        content: "Civil Engineering software skills inventory for Rabin Giri covering AutoCAD, Civil 3D, ETABS, HEC-RAS, MS Project, and ArcGIS.",
+        content:
+          "Civil Engineering software skills inventory for Rabin Giri covering AutoCAD, Civil 3D, ETABS, HEC-RAS, MS Project, and ArcGIS.",
       },
     ],
   }),
@@ -54,7 +55,9 @@ function SkillsPage() {
                   Software Tools & Technical Skills
                 </h1>
                 <p className="mt-2 text-xs sm:text-sm text-[#4B5563] leading-relaxed">
-                  Technical proficiency organized by Civil Engineering specialization: Design & Drafting, Structural Analysis, Water Resources & Hydrology, Project Management, and GIS Spatial Mapping.
+                  Technical proficiency organized by Civil Engineering specialization: Design &
+                  Drafting, Structural Analysis, Water Resources & Hydrology, Project Management,
+                  and GIS Spatial Mapping.
                 </p>
               </div>
 
@@ -65,7 +68,9 @@ function SkillsPage() {
                     <Layers className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Total Proficiency</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Total Proficiency
+                    </div>
                     <div className="text-xs font-bold text-[#0F2D5C]">10+ Engineering Tools</div>
                   </div>
                 </div>
@@ -75,7 +80,9 @@ function SkillsPage() {
                     <Building2 className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Structural & CAD</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Structural & CAD
+                    </div>
                     <div className="text-xs font-bold text-[#0F2D5C]">AutoCAD, Civil 3D, ETABS</div>
                   </div>
                 </div>
@@ -85,7 +92,9 @@ function SkillsPage() {
                     <Droplets className="h-4 w-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">Water & GIS</div>
+                    <div className="text-[11px] font-bold uppercase text-[#6B7280]">
+                      Water & GIS
+                    </div>
                     <div className="text-xs font-bold text-[#0F2D5C]">HEC-RAS, ArcGIS, QGIS</div>
                   </div>
                 </div>
@@ -136,4 +145,3 @@ function SkillsPage() {
     </div>
   );
 }
-

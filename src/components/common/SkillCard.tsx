@@ -32,7 +32,7 @@ const ICON_MAP: Record<string, typeof Layers> = {
 
 export function SkillCard({ skill }: SkillCardProps) {
   const skillKey = Object.keys(ICON_MAP).find((k) =>
-    skill.name.toLowerCase().includes(k.toLowerCase())
+    skill.name.toLowerCase().includes(k.toLowerCase()),
   );
   const IconComponent = skillKey ? ICON_MAP[skillKey] : Layers;
 
@@ -54,17 +54,11 @@ export function SkillCard({ skill }: SkillCardProps) {
             <h4 className="text-sm font-bold text-[#0F2D5C] group-hover:text-[#2E5BFF] transition-colors leading-tight">
               {skill.name}
             </h4>
-            <span className="text-[11px] font-semibold text-[#6B7280]">
-              Civil Engineering Tool
-            </span>
+            <span className="text-[11px] font-semibold text-[#6B7280]">Civil Engineering Tool</span>
           </div>
         </div>
 
-        {skill.note && (
-          <p className="mt-3 text-xs text-[#4B5563] leading-relaxed">
-            {skill.note}
-          </p>
-        )}
+        {skill.note && <p className="mt-3 text-xs text-[#4B5563] leading-relaxed">{skill.note}</p>}
       </div>
     </motion.div>
   );

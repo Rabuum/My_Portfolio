@@ -1,6 +1,16 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink, CheckCircle2, Star, X, Target, UserCheck, ShieldCheck, FileText, Download } from "lucide-react";
+import {
+  ExternalLink,
+  CheckCircle2,
+  Star,
+  X,
+  Target,
+  UserCheck,
+  ShieldCheck,
+  FileText,
+  Download,
+} from "lucide-react";
 import { Project } from "../../data/portfolio";
 
 interface ProjectCardProps {
@@ -44,7 +54,8 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
               onError={(e) => {
                 const target = e.currentTarget as HTMLImageElement;
                 if (!target.src.includes("photo-1504307651254-35680f356dfd")) {
-                  target.src = "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80";
+                  target.src =
+                    "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80";
                 }
               }}
             />
@@ -57,27 +68,27 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
           <h3 className="mt-4 text-sm font-bold text-[#0F2D5C] group-hover:text-[#2E5BFF] transition-colors leading-snug font-heading">
             {project.title}
           </h3>
-          <p className="mt-2 text-[11px] text-[#4B5563] leading-relaxed">
-            {project.description}
-          </p>
+          <p className="mt-2 text-[11px] text-[#4B5563] leading-relaxed">{project.description}</p>
 
           {/* Problem / Purpose Callout */}
           {project.purpose && (
             <div className="mt-3 rounded-xl bg-[#F5F7FA] border border-[#E5E7EB] p-2.5">
               <div className="flex items-center gap-1.5 font-bold text-[#0F2D5C] mb-1">
                 <Target className="h-3 w-3 text-[#2E5BFF] shrink-0" />
-                <span className="text-[10px] uppercase tracking-wider">Problem & Research Purpose</span>
+                <span className="text-[10px] uppercase tracking-wider">
+                  Problem & Research Purpose
+                </span>
               </div>
-              <p className="text-[#4B5563] leading-relaxed text-[10px]">
-                {project.purpose}
-              </p>
+              <p className="text-[#4B5563] leading-relaxed text-[10px]">{project.purpose}</p>
             </div>
           )}
 
           {/* Key Deliverables / Empirical Findings */}
           {project.features && project.features.length > 0 && (
             <div className="mt-3 space-y-1.5 pt-3 border-t border-[#E5E7EB]">
-              <p className="text-[10px] font-bold uppercase tracking-wider text-[#0F2D5C] mb-1.5">Key Findings</p>
+              <p className="text-[10px] font-bold uppercase tracking-wider text-[#0F2D5C] mb-1.5">
+                Key Findings
+              </p>
               {project.features.slice(0, 3).map((feat, idx) => (
                 <div key={idx} className="flex items-start gap-1.5 text-[10px] text-[#333333]">
                   <CheckCircle2 className="h-3 w-3 shrink-0 text-[#2E5BFF] mt-0.5" />
@@ -109,17 +120,19 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
           <div className="flex items-center justify-between gap-2">
             {/* Direct PDF Download / View Link */}
             {project.pdfUrl ? (
-            <a
-              href={project.pdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              download
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#0F2D5C]/30 bg-[#0F2D5C]/5 px-3 py-1.5 text-xs font-bold text-[#0F2D5C] hover:bg-[#0F2D5C] hover:text-white transition-all shadow-2xs cursor-pointer"
-            >
-              <Download className="h-3.5 w-3.5" />
-              <span>Download PDF</span>
-            </a>
-            ) : <div />}
+              <a
+                href={project.pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#0F2D5C]/30 bg-[#0F2D5C]/5 px-3 py-1.5 text-xs font-bold text-[#0F2D5C] hover:bg-[#0F2D5C] hover:text-white transition-all shadow-2xs cursor-pointer"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span>Download PDF</span>
+              </a>
+            ) : (
+              <div />
+            )}
 
             <button
               onClick={() => setModalOpen(true)}
@@ -159,7 +172,8 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
 
               {project.institution && (
                 <p className="mt-1 text-xs text-[#6B7280]">
-                  {project.institution} {project.supervisor ? `· Advisor: ${project.supervisor}` : ""}
+                  {project.institution}{" "}
+                  {project.supervisor ? `· Advisor: ${project.supervisor}` : ""}
                 </p>
               )}
 
@@ -171,7 +185,8 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                   onError={(e) => {
                     const target = e.currentTarget as HTMLImageElement;
                     if (!target.src.includes("photo-1504307651254-35680f356dfd")) {
-                      target.src = "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80";
+                      target.src =
+                        "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80";
                     }
                   }}
                 />
@@ -195,9 +210,7 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                       <Target className="h-3.5 w-3.5 text-[#2E5BFF]" />
                       <span>Problem Statement & Research Purpose</span>
                     </h4>
-                    <p className="text-xs text-[#4B5563] leading-relaxed">
-                      {project.purpose}
-                    </p>
+                    <p className="text-xs text-[#4B5563] leading-relaxed">{project.purpose}</p>
                   </div>
                 )}
 
@@ -225,9 +238,7 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                       <UserCheck className="h-3.5 w-3.5 text-[#2E5BFF]" />
                       <span>Author Role & Team Contribution</span>
                     </h4>
-                    <p className="text-xs text-[#4B5563]">
-                      {project.role}
-                    </p>
+                    <p className="text-xs text-[#4B5563]">{project.role}</p>
                   </div>
                 )}
 
@@ -272,26 +283,26 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
               {/* Action Bar with PDF Links */}
               <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex flex-wrap items-center justify-between gap-3">
                 {project.pdfUrl ? (
-                <div className="flex items-center gap-2">
-                  <a
-                    href={project.pdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl bg-[#0F2D5C] px-4 py-2 text-xs font-bold text-white hover:bg-[#1A3D74] transition-all shadow-xs"
-                  >
-                    <FileText className="h-4 w-4" />
-                    <span>Open Full PDF Document</span>
-                  </a>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href={project.pdfUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-xl bg-[#0F2D5C] px-4 py-2 text-xs font-bold text-white hover:bg-[#1A3D74] transition-all shadow-xs"
+                    >
+                      <FileText className="h-4 w-4" />
+                      <span>Open Full PDF Document</span>
+                    </a>
 
-                  <a
-                    href={project.pdfUrl}
-                    download
-                    className="inline-flex items-center gap-2 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] px-4 py-2 text-xs font-bold text-[#0F2D5C] hover:bg-[#0F2D5C] hover:text-white transition-all shadow-xs"
-                  >
-                    <Download className="h-4 w-4" />
-                    <span>Download PDF</span>
-                  </a>
-                </div>
+                    <a
+                      href={project.pdfUrl}
+                      download
+                      className="inline-flex items-center gap-2 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] px-4 py-2 text-xs font-bold text-[#0F2D5C] hover:bg-[#0F2D5C] hover:text-white transition-all shadow-xs"
+                    >
+                      <Download className="h-4 w-4" />
+                      <span>Download PDF</span>
+                    </a>
+                  </div>
                 ) : null}
 
                 <button
