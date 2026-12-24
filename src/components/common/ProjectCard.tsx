@@ -10,6 +10,8 @@ import {
   ShieldCheck,
   FileText,
   Download,
+  Lock,
+  BookOpen,
 } from "lucide-react";
 import { Project } from "../../data/portfolio";
 
@@ -214,11 +216,33 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                   </div>
                 )}
 
+                {/* Main Project Sections Summary (for confidential / summary-only reports) */}
+                {project.mainSections && project.mainSections.length > 0 && (
+                  <div className="rounded-2xl bg-[#F5F7FA] border border-[#E5E7EB] p-4 space-y-3">
+                    <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F2D5C] flex items-center gap-1.5">
+                      <BookOpen className="h-3.5 w-3.5 text-[#2E5BFF]" />
+                      <span>Main Project Sections (Summary)</span>
+                    </h4>
+                    <div className="space-y-2.5">
+                      {project.mainSections.map((section, idx) => (
+                        <div key={idx} className="rounded-xl bg-white border border-[#E5E7EB] p-3">
+                          <h5 className="text-xs font-bold text-[#0F2D5C]">{section.title}</h5>
+                          <p className="mt-1 text-xs text-[#4B5563] leading-relaxed">
+                            {section.summary}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {/* Key Empirical Findings & Features */}
                 {project.features && project.features.length > 0 && (
                   <div>
                     <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F2D5C] mb-2">
-                      Key Experimental Findings & Deliverables
+                      {project.confidentialNote
+                        ? "Key Highlights"
+                        : "Key Experimental Findings & Deliverables"}
                     </h4>
                     <ul className="space-y-2 text-xs text-[#333333]">
                       {project.features.map((feat, idx) => (
@@ -280,7 +304,7 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                 </div>
               </div>
 
-              {/* Action Bar with PDF Links */}
+              {/* Action Bar with PDF Links or Confidentiality Note */}
               <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex flex-wrap items-center justify-between gap-3">
                 {project.pdfUrl ? (
                   <div className="flex items-center gap-2">
@@ -302,6 +326,11 @@ export function ProjectCard({ project, featured }: ProjectCardProps) {
                       <Download className="h-4 w-4" />
                       <span>Download PDF</span>
                     </a>
+                  </div>
+                ) : project.confidentialNote ? (
+                  <div className="inline-flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs font-medium text-amber-900">
+                    <Lock className="h-3.5 w-3.5 shrink-0 text-amber-700" />
+                    <span>{project.confidentialNote}</span>
                   </div>
                 ) : null}
 

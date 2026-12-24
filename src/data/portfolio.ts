@@ -12,7 +12,12 @@ export interface Project {
   institution?: string;
   supervisor?: string;
   standards?: string[];
-  pdfUrl: string;
+  pdfUrl?: string;
+  confidentialNote?: string;
+  mainSections?: {
+    title: string;
+    summary: string;
+  }[];
   githubUrl?: string;
   demoUrl?: string;
   featured?: boolean;
@@ -240,7 +245,30 @@ export const PORTFOLIO_DATA = {
       purpose:
         "Concrete cracking accelerates steel reinforcement corrosion and reduces structural lifespan. This study investigates affordable, locally accessible self-healing agents in Nepal to autonomously repair micro-cracks and enhance concrete durability.",
       image: "/pro_photo.png",
-      pdfUrl: "/documents/Evaluation_of_Crack_Sealing_Performance_in_Concrete.pdf",
+      confidentialNote:
+        "Full thesis PDF is kept confidential as this is an original academic research project. Summary only; full report available on request.",
+      mainSections: [
+        {
+          title: "1. Introduction & Problem Statement",
+          summary:
+            "Micro-cracking in reinforced concrete creates pathways for water and aggressive agents that accelerate steel corrosion and reduce durability. This project explores cost-effective, locally accessible self-healing strategies suitable for construction contexts in Nepal.",
+        },
+        {
+          title: "2. Materials & Self-Healing Systems",
+          summary:
+            "Ordinary Portland Cement (OPC 43 Grade) concrete specimens were investigated alongside four crack-sealing systems—epoxy resin, gelatin–gum arabic microencapsulated epoxy, gypsum paste, and fly ash combined with coconut coir fibers—using standard IS mix design principles.",
+        },
+        {
+          title: "3. Experimental Methodology & Testing",
+          summary:
+            "Standard cubes (150 mm) and cylinders (150 × 300 mm) were cast, cured, and pre-cracked under controlled loading at 7 days using a Universal Testing Machine (UTM), followed by healing observation and residual compressive/split tensile strength evaluation at 28 days.",
+        },
+        {
+          title: "4. Key Outcomes & Significance",
+          summary:
+            "All modified systems demonstrated meaningful crack closure and strength-recovery potential relative to control specimens, indicating strong promise for improving service life in water-retaining and general structural concrete. Detailed datasets, mix proportions, and raw test logs are withheld to maintain project confidentiality.",
+        },
+      ],
       technologies: [
         "OPC 43 Grade Cement",
         "Universal Testing Machine (UTM)",
@@ -251,10 +279,8 @@ export const PORTFOLIO_DATA = {
       ],
       features: [
         "Conducted 7-day & 28-day compressive and split tensile testing on 150mm cubes & 150x300mm cylinders as per IS 516.",
-        "Induced controlled artificial cracks on Day 7 using UTM; evaluated healing & residual strength on Day 28.",
-        "Epoxy resin achieved highest 7-day compressive strength (15.12 MPa, +18.95% over control) & 76.68% strength recovery.",
-        "Gypsum demonstrated highest crack healing efficiency (~88% strength recovery) & near-complete surface crack closure.",
-        "Fly ash + coconut coir achieved 14.37 MPa 7-day strength and 75.91% strength recovery using local Nepalese materials.",
+        "Induced controlled artificial cracks on Day 7 using UTM; evaluated visual crack closure & residual strength recovery on Day 28.",
+        "Compared locally accessible Nepalese materials (gypsum, fly ash + coconut coir) alongside epoxy-based sealing systems.",
       ],
       role: "Co-Investigator & Undergraduate Lab Researcher (Madan Sapkota, Rabin Giri, Bishal Panthi)",
       institution: "Nepal Engineering College, Pokhara University",
@@ -436,6 +462,94 @@ export const PORTFOLIO_DATA = {
   ] as CertificationItem[],
 
   blogPosts: [
+    {
+      id: "post-melamchi-gis-watershed-risk",
+      slug: "integrated-flood-watershed-risk-assessment-melamchi-river-basin",
+      title:
+        "Integrated Flood and Watershed Risk Assessment for the Melamchi River Basin: A GIS-Based Approach",
+      excerpt:
+        "A research proposal outlining a GIS-based approach using open-access geospatial datasets to assess flood susceptibility, watershed risk, and exposed communities in the Melamchi River Basin, Nepal.",
+      date: "December 2026",
+      readTime: "6 min read",
+      category: "GIS & Hydrology",
+      tags: [
+        "Melamchi River Basin",
+        "GIS",
+        "Flood Risk Assessment",
+        "IWRM",
+        "Watershed Management",
+        "Geospatial Data",
+      ],
+      image: "/river-dam-nepal.jpg",
+      author: "Rabin Giri",
+      featured: true,
+      content: `**Integrated Flood and Watershed Risk Assessment for Sustainable Management of the Melamchi River Basin, Nepal: A GIS-Based Approach Using Publicly Available Geospatial Data**
+
+### 1. Introduction and Background
+
+The Melamchi River Basin in Sindhupalchok District, Nepal, supports local farming communities and the Melamchi Water Supply Project, which brings drinking water to the Kathmandu Valley. The basin is also hazard-prone. Its steep terrain, intense monsoon rainfall and unstable slopes make floods, landslides and sediment problems a regular threat.
+
+The flood of 15 June 2021 showed how far these hazards can reach. It damaged settlements, farmland, roads, bridges and water supply infrastructure across the watershed. Studies link the disaster to a combination of prolonged rainfall, unstable slopes, landslides and heavy sediment movement (Maharjan and Steiner, 2021), and others have looked at post-flood conditions, land-use change and hazard mapping (Thapa and Prasai, 2022; Adhikari et al., 2023; Asian Development Bank, 2023). What is still missing is a clear link between the physical conditions that drive flooding and the people and land exposed to it.
+
+This research proposes a GIS-based assessment of flood and watershed risk in the Melamchi basin. Instead of looking at flood hazard alone, it will bring together terrain, rainfall, land cover, soil, drainage and the location of settlements. The aim is to highlight those areas requiring the greatest attention and to provide planners with information for more sustainable water and watershed management.
+
+### 2. Research Aim and Objectives
+
+The main aim is to assess flood susceptibility and watershed-related risk in the Melamchi River Basin using publicly available geospatial data and GIS techniques, in support of Integrated Water Resources Management (IWRM). The specific objectives are to:
+
+1. Delineate the basin and describe its topography and drainage.
+2. Assess how rainfall, slope, elevation, land cover, soil and distance from rivers influence flood susceptibility.
+3. Examine land cover and identify settlements, farmland and infrastructure that may be exposed to flood-prone areas.
+4. Identify priority areas for watershed conservation, flood risk reduction and sustainable land and water management.
+
+### 3. Proposed Methodology
+
+The study will rely mainly on secondary data from open-access satellite and geospatial sources. ArcGIS will be used for data processing, spatial analysis and map preparation.
+
+**3.1 Study Area and Data Collection**
+
+The basin will be delineated from a digital elevation model (DEM). The main datasets are:
+
+- **Terrain:** Copernicus DEM GLO-30 for elevation, slope and drainage.
+- **Rainfall:** CHIRPS precipitation data for spatial, seasonal and historical rainfall patterns.
+- **Land cover:** ESA WorldCover and Sentinel-2 imagery for forest, agricultural, built-up, barren and water areas.
+- **Soil:** SoilGrids for soil texture and related properties.
+- **River network:** HydroSHEDS for drainage analysis and watershed delineation.
+- **Population and settlements:** WorldPop and OpenStreetMap to identify exposed communities and infrastructure.
+
+Where available, published flood assessments, historical flood records and landslide inventories will help interpret and validate the results.
+
+**3.2 GIS-Based Flood Susceptibility Assessment**
+
+Slope, elevation, rainfall, land cover, soil, drainage density and distance from rivers will be prepared as spatial layers in ArcGIS, standardised and combined through multi-criteria evaluation. The Analytical Hierarchy Process (AHP) may be used to weight the factors, supported by the literature and a sensitivity check. The result will be a map of relative flood susceptibility across the basin. It will not be a hydraulic simulation of flood depth, velocity or discharge.
+
+**3.3 Exposure and Watershed Risk Assessment**
+
+The susceptibility map will be overlaid with population, settlement locations, farmland and available infrastructure data to show which communities and land uses sit in vulnerable zones. Land cover will also be reviewed to see how watershed conditions relate to risk. From this, priority areas for watershed protection, river corridor management and risk reduction will be identified. The assessment will consider both upstream conditions and downstream exposure, since the two are closely linked.
+
+**3.4 Data Quality and Validation**
+
+I will check the resolution, time coverage, completeness and limitations of each dataset. Where suitable flood or landslide records exist, the results will be compared with them. I will also test how different factor weights change the final map, to understand how much the results depend on my assumptions.
+
+### 4. Expected Outcomes and Relevance to IWRM
+
+The research is expected to produce a basin boundary map, terrain and drainage maps, a flood susceptibility map, and maps of exposed settlements and land use. It will also point out priority locations for watershed conservation and flood risk reduction.
+
+The study contributes to IWRM by bringing hydrological conditions, land use, environmental considerations and community exposure into one spatial assessment. Its findings could support local planning, watershed conservation, better land-use decisions and more informed flood risk management in the Melamchi basin.
+
+### 5. Personal Motivation
+
+My interest in this research comes from my connection to Melamchi, where I spent a lot of time with my grandparents. I observed the impact of the flood of 2021 on the region and I am interested in learning more about the potential of GIS and public geospatial data to inform the identification of vulnerable locations and improve watershed management. This work aims to develop an understanding and knowledge base that could eventually help in the development of more resilient water resources planning in Nepal.
+
+---
+
+### References
+
+1. **Maharjan, S. B., Steiner, J. F., Shrestha, M., Jackson, M., Shrestha, M. S., Shrestha, A. B., Nepal, S., Gupta, N., Maharjan, A., Bajracharya, B., & Rasul, G. (2021).** *The Melamchi flood disaster: Cascading hazard and the need for multihazard risk management.* International Centre for Integrated Mountain Development (ICIMOD). [https://doi.org/10.53055/ICIMOD.981](https://doi.org/10.53055/ICIMOD.981)
+2. **Thapa, N., and Prasai, R. (2022).** *Impacts of floods in land use land cover change: A case study of Indrawati and Melamchi River, Melamchi and Indrawati municipality, Nepal.* International Journal of Multidisciplinary Research and Growth Evaluation, 3(5), 374–384. [https://doi.org/10.54660/anfo.2022.3.5.18](https://doi.org/10.54660/anfo.2022.3.5.18)
+3. **Adhikari, T. R., et al. (2023).** *Evaluation of post extreme floods in high mountain region: A case study of the Melamchi flood 2021 at the Koshi River Basin in Nepal.* Natural Hazards Research. [https://doi.org/10.1016/j.nhres.2023.07.001](https://doi.org/10.1016/j.nhres.2023.07.001)
+4. **Asian Development Bank. (2023).** *Mapping Hazards in Nepal’s Melamchi River: Catchment to Enhance Kathmandu’s Water Security.* [https://doi.org/10.22617/TCS230541-2](https://doi.org/10.22617/TCS230541-2)`,
+    },
     {
       id: "post-why-water-resources",
       slug: "why-i-am-interested-in-water-resources-engineering",
