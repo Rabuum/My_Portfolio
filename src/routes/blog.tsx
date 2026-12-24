@@ -547,15 +547,20 @@ function BlogPage() {
                     const imgMatch = trimmed.match(/^!\[(.*?)\]\((.*?)\)$/);
                     if (imgMatch) {
                       const [, alt, src] = imgMatch;
+                      const isDiagram = src.toLowerCase().endsWith(".svg");
                       return (
                         <figure
                           key={i}
-                          className="my-6 rounded-2xl overflow-hidden border border-[#E5E7EB] bg-[#F5F7FA] shadow-xs"
+                          className={`my-6 rounded-2xl overflow-hidden border border-[#E5E7EB] shadow-xs ${
+                            isDiagram ? "bg-white" : "bg-[#F5F7FA]"
+                          }`}
                         >
                           <img
                             src={src}
                             alt={alt}
-                            className="w-full h-auto max-h-[460px] object-cover"
+                            className={`w-full h-auto ${
+                              isDiagram ? "object-contain p-2 sm:p-3" : "max-h-[460px] object-cover"
+                            }`}
                           />
                           {alt && (
                             <figcaption className="p-3 text-center text-xs text-[#4B5563] italic bg-white border-t border-[#E5E7EB]">
@@ -563,6 +568,19 @@ function BlogPage() {
                             </figcaption>
                           )}
                         </figure>
+                      );
+                    }
+
+                    // Centered display equation block: $$ formula $$
+                    if (trimmed.startsWith("$$") && trimmed.endsWith("$$")) {
+                      const formula = trimmed.slice(2, -2).trim();
+                      return (
+                        <div
+                          key={i}
+                          className="my-4 rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] px-5 py-4 text-center font-serif text-lg sm:text-xl font-bold text-[#0F2D5C] tracking-wide shadow-2xs"
+                        >
+                          {formula}
+                        </div>
                       );
                     }
 

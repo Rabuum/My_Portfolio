@@ -463,13 +463,174 @@ export const PORTFOLIO_DATA = {
 
   blogPosts: [
     {
+      id: "post-groundwater-surface-water",
+      slug: "groundwater-and-surface-water-understanding-their-hidden-connection",
+      title: "Groundwater and Surface Water: Understanding Their Hidden Connection",
+      excerpt:
+        "How water moves between rivers, soil, and underground aquifers, and why this relationship matters in water resources engineering.",
+      date: "December 2026",
+      readTime: "6–7 min read",
+      category: "Water Resources",
+      tags: [
+        "Groundwater",
+        "Surface Water",
+        "Darcy's Law",
+        "Baseflow",
+        "Hydrogeology",
+        "Water Resources Engineering",
+      ],
+      image: "/groundwater-river-landscape.jpg",
+      author: "Rabin Giri",
+      featured: true,
+      content: `*How water moves between rivers, soil, and underground aquifers, and why this relationship matters in water resources engineering.*
+
+## 1. Introduction
+
+When we think about water resources, rivers, lakes, and reservoirs are usually the first things that come to mind. However, a significant amount of freshwater is stored beneath the Earth's surface as groundwater.
+
+Although surface water and groundwater are often considered separate resources, they are closely connected. Water continuously moves between the ground surface and underground formations through natural processes such as infiltration, seepage, recharge, and discharge.
+
+This connection plays an important role in maintaining river flow, supplying water to communities, supporting agriculture, and sustaining natural ecosystems.
+
+From a civil engineering perspective, understanding how these two water systems interact is essential for effective water resources planning, groundwater management, flood assessment, and sustainable infrastructure development.
+
+## 2. Understanding Surface Water and Groundwater
+
+**Surface Water**
+
+Surface water refers to water available on the Earth's surface. Rivers, streams, lakes, ponds, and reservoirs are common examples. These water bodies receive water from rainfall, snowmelt, surface runoff, and groundwater discharge.
+
+**Groundwater**
+
+Groundwater is the water stored beneath the Earth's surface within the pores of soil and fractures of rocks. It moves through underground geological formations called aquifers.
+
+The availability of groundwater depends on geological conditions, soil characteristics, rainfall, infiltration, and the rate of groundwater extraction.
+
+When rainfall reaches the ground, a portion flows over the surface as runoff, while another portion infiltrates into the soil. Some of this infiltrated water moves deeper and eventually contributes to groundwater recharge.
+
+## 3. How Do Groundwater and Surface Water Interact?
+
+Groundwater and surface water interact through the movement of water between rivers, lakes, and underground aquifers. This exchange depends mainly on differences in hydraulic head and the permeability of the surrounding geological materials.
+
+There are three important aspects of this interaction.
+
+![Diagram 1: Groundwater and surface water interaction — gaining stream (baseflow) vs. losing stream (recharge)](/diagrams/groundwater-surface-water-interaction.svg)
+
+### A. Surface Water Contributing to Groundwater Recharge
+
+When the water level in a river or lake is higher than the groundwater level in the surrounding aquifer, water may seep through the riverbed or lakebed into the underground formation.
+
+This condition is known as a **losing stream**.
+
+The process contributes to groundwater recharge and can increase underground water storage. It is also used in managed aquifer recharge projects, where surface water is directed into suitable infiltration areas to replenish groundwater reserves.
+
+### B. Groundwater Contributing to River Flow
+
+In some areas, groundwater levels are higher than the water level in nearby rivers. Under these conditions, groundwater moves towards the river and contributes to its flow.
+
+This condition is known as a **gaining stream**.
+
+It is particularly important during dry periods when rainfall and surface runoff are limited. Groundwater discharge helps maintain river flow and supports aquatic ecosystems. This contribution to river flow is commonly called **baseflow**.
+
+### C. Seasonal Changes in Water Exchange
+
+The interaction between groundwater and surface water can change with the seasons.
+
+During the monsoon season, increased rainfall can raise river levels and improve groundwater recharge. Depending on local hydraulic conditions, rivers may recharge nearby aquifers or receive groundwater discharge.
+
+During dry seasons, groundwater discharge may become an important source of river flow, particularly in rivers that remain hydraulically connected to surrounding aquifers.
+
+Therefore, the relationship between these two water sources is dynamic rather than constant.
+
+## 4. The Engineering Principles Behind Groundwater Movement
+
+From an engineering perspective, groundwater movement is governed by hydraulic gradients and the ability of soil and rock formations to transmit water.
+
+One of the fundamental principles used to understand groundwater flow is **Darcy's Law**.
+
+$$Q = K × i × A$$
+
+Where:
+
+- **Q** = Groundwater flow rate (m³/s)
+- **K** = Hydraulic conductivity (m/s)
+- **i** = Hydraulic gradient (dimensionless, equal to Δh / L)
+- **A** = Cross-sectional area of flow (m²)
+
+![Diagram 2: Darcy's Law schematic illustrating hydraulic heads (h₁, h₂), head loss (Δh), flow length (L), cross-sectional area (A), and hydraulic conductivity (K)](/diagrams/darcys-law-diagram.svg)
+
+Hydraulic conductivity describes how easily water can move through soil or rock. For example, gravel and coarse sand generally allow water to flow more easily than clay.
+
+The hydraulic gradient represents the change in hydraulic head over a given distance. Groundwater generally moves from higher hydraulic head towards lower hydraulic head.
+
+These principles help engineers estimate groundwater flow, analyse seepage, evaluate aquifer characteristics, and understand the exchange of water between rivers and underground formations.
+
+## 5. Why Does This Relationship Matter in Civil Engineering?
+
+Understanding groundwater and surface water interaction has several practical applications in civil and environmental engineering.
+
+**1. Water Supply and Resource Planning**
+
+Groundwater and surface water are important sources of drinking water and irrigation. Understanding their interaction helps engineers assess water availability, plan extraction, and avoid unsustainable use of groundwater resources.
+
+**2. Flood Assessment and Management**
+
+During heavy rainfall, river levels may rise and water can move into nearby riverbanks and surrounding aquifers. This temporary storage of river water in riverbank sediments is known as **bank storage**.
+
+Understanding this process can improve river-flow analysis and flood management.
+
+**3. Groundwater Recharge and Conservation**
+
+Urbanisation and increasing paved surfaces can reduce natural infiltration and groundwater recharge. Engineers can help address this issue through rainwater harvesting, infiltration structures, and managed aquifer recharge.
+
+**4. Foundation and Infrastructure Design**
+
+Groundwater conditions are important in the design and construction of foundations, tunnels, retaining walls, and underground structures. Changes in groundwater levels can influence seepage, soil stability, excavation conditions, and structural performance.
+
+**5. Water Quality and Environmental Protection**
+
+Groundwater and surface water can influence each other's quality. Pollutants from agricultural activities, industries, and wastewater discharge may enter rivers or infiltrate into aquifers.
+
+Understanding their interaction is therefore important for protecting both underground and surface water resources.
+
+## 6. Groundwater and Surface Water in the Context of Nepal
+
+Nepal has diverse geographical and geological conditions, ranging from the Himalayan mountains and hills to the Terai plains. These variations influence the availability, movement, and storage of both surface water and groundwater.
+
+In the Kathmandu Valley, groundwater is an important source of water supply. Increasing urbanisation and groundwater extraction have made sustainable aquifer management an important concern.
+
+In the hilly and mountainous regions, rainfall, topography, geological formations, and drainage characteristics influence the movement of water through watersheds. Understanding these processes is essential for watershed management, river conservation, and sustainable water resources planning.
+
+For a country like Nepal, where water resources support agriculture, hydropower, drinking water supply, and economic development, groundwater and surface water should be managed as interconnected parts of a single system.
+
+## 7. Conclusion
+
+Groundwater and surface water are not independent resources. They are interconnected through natural processes that continuously transfer water between the Earth's surface and underground geological formations.
+
+Their interaction influences river flow, groundwater availability, flood behaviour, water quality, and the long-term sustainability of water supply systems.
+
+For civil engineers, understanding this relationship is important when planning water infrastructure, assessing groundwater conditions, managing watersheds, and protecting natural water resources.
+
+As water demand increases and environmental conditions continue to change, an integrated approach to water resources management becomes increasingly important.
+
+**Understanding the water beneath our feet is just as important as understanding the rivers that flow across our land.**
+
+---
+
+*References for further reading:*
+
+- [USGS – Ground Water and Surface Water: A Single Resource (Circular 1139)](https://pubs.usgs.gov/circ/cir1139/)
+- [USGS – Groundwater Flow and the Water Cycle](https://www.usgs.gov/special-topics/water-science-school/science/groundwater-flow-and-water-cycle) and [USGS – Groundwater Information by Topic](https://www.usgs.gov/mission-areas/water-resources/science/groundwater-information-topic)
+- Freeze, R. A. and Cherry, J. A. – *Groundwater* (1979).`,
+    },
+    {
       id: "post-melamchi-gis-watershed-risk",
       slug: "integrated-flood-watershed-risk-assessment-melamchi-river-basin",
       title:
         "Integrated Flood and Watershed Risk Assessment for the Melamchi River Basin: A GIS-Based Approach",
       excerpt:
         "A research proposal outlining a GIS-based approach using open-access geospatial datasets to assess flood susceptibility, watershed risk, and exposed communities in the Melamchi River Basin, Nepal.",
-      date: "December 2026",
+      date: "November 2026",
       readTime: "6 min read",
       category: "GIS & Hydrology",
       tags: [

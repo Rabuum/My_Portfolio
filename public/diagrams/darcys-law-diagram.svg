@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-labelledby="darcy-title darcy-desc">
+  <title id="darcy-title">Darcy's Law Schematic Diagram</title>
+  <desc id="darcy-desc">Engineering schematic illustrating Darcy's Law (Q = K * i * A) with hydraulic heads h1 and h2, head loss delta h, flow length L, cross-sectional area A, and hydraulic conductivity K.</desc>
+  <defs>
+    <linearGradient id="aquiferGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+    <marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F2D5C" />
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 z" fill="#475569" />
+    </marker>
+    <pattern id="soilDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1.5" fill="#92400E" fill-opacity="0.35" />
+      <circle cx="13" cy="11" r="1.8" fill="#78350F" fill-opacity="0.3" />
+      <circle cx="8" cy="15" r="1.1" fill="#B45309" fill-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="500" rx="16" fill="#FFFFFF" />
+  <rect x="16" y="16" width="928" height="468" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="480" y="48" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#0F2D5C">
+    Diagram 2: Darcy's Law — Governing Principle of Groundwater Flow
+  </text>
+  <text x="480" y="70" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#475569">
+    Groundwater flows from higher hydraulic head (h₁) toward lower hydraulic head (h₂) across saturated porous media
+  </text>
+
+  <!-- Datum Reference Line -->
+  <line x1="60" y1="395" x2="620" y2="395" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="64" y="414" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#475569">
+    Elevation Datum (z = 0)
+  </text>
+
+  <!-- Saturated Porous Medium / Aquifer Column -->
+  <rect x="170" y="250" width="350" height="110" rx="6" fill="url(#aquiferGrad)" stroke="#0F2D5C" stroke-width="2" />
+  <rect x="170" y="250" width="350" height="110" rx="6" fill="url(#soilDots)" />
+
+  <!-- Cross-sectional Area A highlight on inlet/outlet -->
+  <ellipse cx="170" cy="305" rx="14" ry="55" fill="#7DD3FC" fill-opacity="0.7" stroke="#0F2D5C" stroke-width="2" />
+  <ellipse cx="520" cy="305" rx="14" ry="55" fill="#BAE6FD" fill-opacity="0.7" stroke="#0F2D5C" stroke-width="2" />
+  <text x="142" y="302" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#0F2D5C">
+    Area A
+  </text>
+  <text x="142" y="318" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569">
+    (m²)
+  </text>
+
+  <!-- Flow Arrows through Porous Medium -->
+  <line x1="196" y1="280" x2="290" y2="280" stroke="#0F2D5C" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+  <line x1="315" y1="280" x2="490" y2="280" stroke="#0F2D5C" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+  <line x1="196" y1="330" x2="290" y2="330" stroke="#0F2D5C" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+  <line x1="315" y1="330" x2="490" y2="330" stroke="#0F2D5C" stroke-width="2.2" marker-end="url(#arrowNavy)" />
+
+  <!-- Porous Media K Label -->
+  <rect x="262" y="292" width="166" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.92" stroke="#0284C7" stroke-width="1" />
+  <text x="345" y="309" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F2D5C">
+    Hydraulic Conductivity (K)
+  </text>
+
+  <!-- Inlet Flow Q -->
+  <line x1="74" y1="305" x2="150" y2="305" stroke="#0F2D5C" stroke-width="3" marker-end="url(#arrowNavy)" />
+  <text x="108" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0F2D5C">
+    Q (m³/s)
+  </text>
+
+  <!-- Outlet Flow Q -->
+  <line x1="540" y1="305" x2="612" y2="305" stroke="#0F2D5C" stroke-width="3" marker-end="url(#arrowNavy)" />
+  <text x="580" y="292" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#0F2D5C">
+    Q
+  </text>
+
+  <!-- Piezometer 1 (Higher Head h1) -->
+  <rect x="215" y="105" width="22" height="145" fill="#FFFFFF" stroke="#0F2D5C" stroke-width="2" />
+  <rect x="217" y="130" width="18" height="120" fill="#38BDF8" fill-opacity="0.85" />
+  <line x1="215" y1="130" x2="237" y2="130" stroke="#0369A1" stroke-width="2" />
+  <text x="226" y="96" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">
+    Piezometer 1
+  </text>
+
+  <!-- Piezometer 2 (Lower Head h2) -->
+  <rect x="453" y="105" width="22" height="145" fill="#FFFFFF" stroke="#0F2D5C" stroke-width="2" />
+  <rect x="455" y="182" width="18" height="68" fill="#38BDF8" fill-opacity="0.85" />
+  <line x1="455" y1="182" x2="473" y2="182" stroke="#0369A1" stroke-width="2" />
+  <text x="464" y="96" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">
+    Piezometer 2
+  </text>
+
+  <!-- Hydraulic Gradient Line -->
+  <line x1="237" y1="130" x2="453" y2="182" stroke="#0284C7" stroke-width="2.2" stroke-dasharray="5 3" />
+  <text x="345" y="142" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0369A1" transform="rotate(13.5 345 142)">
+    Hydraulic Gradient i = Δh / L
+  </text>
+
+  <!-- Head Loss delta h -->
+  <line x1="237" y1="130" x2="495" y2="130" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3" />
+  <line x1="475" y1="182" x2="495" y2="182" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3 3" />
+  <line x1="490" y1="132" x2="490" y2="180" stroke="#DC2626" stroke-width="2" marker-start="url(#arrowDim)" marker-end="url(#arrowDim)" />
+  <text x="502" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#DC2626">
+    Δh = h₁ − h₂
+  </text>
+
+  <!-- h1 and h2 dimensions from datum -->
+  <line x1="196" y1="130" x2="215" y2="130" stroke="#94A3B8" stroke-width="1.2" />
+  <line x1="200" y1="132" x2="200" y2="393" stroke="#475569" stroke-width="1.5" marker-start="url(#arrowDim)" marker-end="url(#arrowDim)" />
+  <rect x="184" y="210" width="32" height="20" rx="4" fill="#F8FAFC" />
+  <text x="200" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">
+    h₁
+  </text>
+
+  <line x1="475" y1="182" x2="492" y2="182" stroke="#94A3B8" stroke-width="1.2" />
+  <line x1="484" y1="184" x2="484" y2="393" stroke="#475569" stroke-width="1.5" marker-start="url(#arrowDim)" marker-end="url(#arrowDim)" />
+  <rect x="468" y="210" width="32" height="20" rx="4" fill="#F8FAFC" />
+  <text x="484" y="224" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">
+    h₂
+  </text>
+
+  <!-- Flow Path Length L -->
+  <line x1="226" y1="376" x2="464" y2="376" stroke="#0F2D5C" stroke-width="1.8" marker-start="url(#arrowDim)" marker-end="url(#arrowDim)" />
+  <rect x="304" y="366" width="82" height="20" rx="4" fill="#F8FAFC" />
+  <text x="345" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0F2D5C">
+    Length (L)
+  </text>
+
+  <!-- Right Side Formula & Legend Card -->
+  <g transform="translate(642, 102)">
+    <rect x="0" y="0" width="280" height="350" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="0" y="0" width="280" height="44" rx="12" fill="#0F2D5C" />
+    <rect x="0" y="28" width="280" height="16" fill="#0F2D5C" />
+    <text x="140" y="27" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">
+      Darcy's Law Equation
+    </text>
+
+    <!-- Formula Box -->
+    <rect x="20" y="62" width="240" height="58" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5" />
+    <text x="140" y="98" text-anchor="middle" font-family="Georgia, Cambria, serif" font-size="24" font-weight="700" fill="#0F2D5C">
+      Q = K × i × A
+    </text>
+
+    <!-- Variables -->
+    <text x="20" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">Q</text>
+    <text x="42" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#334155">= Groundwater flow rate (m³/s)</text>
+
+    <text x="20" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">K</text>
+    <text x="42" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#334155">= Hydraulic conductivity (m/s)</text>
+
+    <text x="20" y="214" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">i</text>
+    <text x="42" y="214" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#334155">= Hydraulic gradient = Δh / L</text>
+
+    <text x="20" y="246" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#0F2D5C">A</text>
+    <text x="42" y="246" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#334155">= Cross-sectional area (m²)</text>
+
+    <!-- Engineering Tip -->
+    <rect x="20" y="268" width="240" height="64" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
+    <text x="32" y="288" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#0F2D5C">Engineering Insight:</text>
+    <text x="32" y="305" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569">Gravel &amp; coarse sand have high K,</text>
+    <text x="32" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#475569">allowing faster flow than clay.</text>
+  </g>
+</svg>
